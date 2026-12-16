@@ -3,34 +3,32 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Valença &amp; Ribeiro Advocacia</title>
-<meta name="claude:search" content="Site de um escritório de advocacia fictício, feito como projeto conceito de portfólio. Mostra áreas de atuação, um guia interativo da primeira consulta que indica os documentos a levar e monta um resumo para o WhatsApp, etapas do atendimento, dúvidas e contato. Visual sóbrio em azul-petróleo, marfim e cobre com tipografia clássica.">
-<meta name="description" content="Valença & Ribeiro Advocacia: atendimento jurídico claro e próximo. Use o guia da primeira consulta e fale com o escritório pelo WhatsApp.">
-<meta name="theme-color" content="#12303a">
+<title>Forja Training Club</title>
+<meta name="claude:search" content="Site de uma academia fictícia, feito como projeto conceito de portfólio. Tem modalidades com fotos, grade de aulas por dia que destaca a próxima aula, planos com troca entre mensal e anual e agendamento de aula experimental pelo WhatsApp. Visual de alto contraste em grafite, branco giz e vermelho sinal, com tipografia condensada.">
+<meta name="description" content="Forja Training Club: musculação, funcional, cross e força. Veja a grade de aulas, compare planos e agende sua aula experimental.">
+<meta name="theme-color" content="#121212">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;0,6..96,600;0,6..96,700;1,6..96,500&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--petro:#12303a;--petro-2:#1a3f4c;--ivory:light-dark(#f4efe6,#0e1a1f);--card:light-dark(#fffcf7,#152530);--ink:light-dark(#14232a,#ece6da);--soft:light-dark(#5b676b,#aab4b5);--cobre:#c27c52;--cobre-d:#9e5c36;--line:light-dark(#e2d9ca,#24404b)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root{color-scheme:dark;--bg:#121212;--bg2:#1a1a1a;--card:#1f1f1f;--chalk:#f2efe9;--soft:#a3a09a;--red:#ff3b2f;--red-d:#d92c21;--line:#2d2d2d}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:84px;overflow-x:clip}
-body{margin:0;background:var(--ivory);color:var(--ink);font:16px/1.65 "Work Sans",system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
-h1,h2,h3{font-family:"Bodoni Moda",Georgia,serif;font-weight:600;line-height:1.05;margin:0;letter-spacing:-.01em}
-h2{font-size:clamp(38px,5.2vw,62px)}h1 em,h2 em{font-style:italic;font-weight:500;color:var(--cobre)}
+html{scroll-behavior:smooth;scroll-padding-top:80px;overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--chalk);font:16px/1.6 Archivo,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:Anton,Impact,"Arial Narrow",sans-serif;font-weight:400;line-height:.95;margin:0;text-transform:uppercase;letter-spacing:.005em}
+h2{font-size:clamp(46px,7vw,96px)}h2 em,h1 em{font-style:normal;color:var(--red)}
 img{max-width:100%;display:block}
-.wrap{max-width:1240px;margin:0 auto;padding:0 22px}
+.wrap{max-width:1280px;margin:0 auto;padding:0 22px}
 section{padding:110px 0}
-.lead{color:var(--soft);font-size:18px;max-width:56ch}
-.kicker{display:flex;align-items:center;gap:12px;font-size:14px;font-weight:600;color:var(--cobre-d);margin-bottom:18px}
-.kicker::before{content:"";width:34px;height:1px;background:currentColor}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 28px;border-radius:4px;background:var(--cobre);color:#fff;font:600 16px "Work Sans",sans-serif;text-decoration:none;border:0;cursor:pointer;transition:transform .25s,background .25s,box-shadow .25s}
-.btn:hover{background:var(--cobre-d);transform:translateY(-2px);box-shadow:0 14px 30px #c27c5240}
-.btn.line{background:transparent;color:inherit;box-shadow:inset 0 0 0 1px currentColor}.btn.line:hover{background:#ffffff14}
-.btn.petro{background:var(--petro);color:#f4efe6}.btn.petro:hover{background:var(--petro-2)}
-a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--cobre);outline-offset:3px}
-.reveal{opacity:0;transform:translateY(30px);transition:opacity 1s cubic-bezier(.2,.7,.2,1),transform 1s cubic-bezier(.2,.7,.2,1)}.reveal.on{opacity:1;transform:none}
-.d1{transition-delay:.12s}.d2{transition-delay:.24s}.d3{transition-delay:.36s}
+.lead{color:var(--soft);font-size:18px;max-width:54ch}
+.tag{display:inline-flex;align-items:center;gap:10px;font-weight:800;font-size:13px;letter-spacing:.14em;color:var(--red);margin-bottom:18px}
+.tag::before{content:"";width:10px;height:10px;background:var(--red)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:0 30px;background:var(--red);color:#fff;font:800 16px Archivo,sans-serif;text-decoration:none;border:0;cursor:pointer;text-transform:uppercase;letter-spacing:.04em;clip-path:polygon(0 0,100% 0,100% calc(100% - 14px),calc(100% - 14px) 100%,0 100%);transition:background .25s,transform .25s}
+.btn:hover{background:var(--red-d);transform:translateY(-2px)}
+.btn.line{background:transparent;box-shadow:inset 0 0 0 2px var(--chalk);clip-path:none}.btn.line:hover{background:var(--chalk);color:var(--bg)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.reveal{opacity:0;transform:translateY(40px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}.reveal.on{opacity:1;transform:none}
+.d1{transition-delay:.1s}.d2{transition-delay:.2s}.d3{transition-delay:.3s}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}html{scroll-behavior:auto}}
 </style>
 </head>
@@ -38,292 +36,278 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 
 <!-- ============ Cabeçalho ============ -->
 <style>
-header{position:fixed;top:0;left:0;right:0;z-index:40;color:#f4efe6;transition:background .35s,box-shadow .35s}
-header.solid{background:color-mix(in srgb,var(--petro) 95%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);box-shadow:0 10px 30px #0003}
-header .wrap{display:flex;align-items:center;justify-content:space-between;height:82px;gap:16px}
-.logo{display:flex;align-items:center;gap:14px;color:inherit;text-decoration:none}
-.logo .mono{width:44px;height:44px;border:1px solid var(--cobre);display:grid;place-items:center;font:italic 600 18px "Bodoni Moda",serif;color:var(--cobre)}
-.logo b{display:block;font:600 19px "Bodoni Moda",serif;letter-spacing:.01em}
-.logo small{display:block;font-size:11px;letter-spacing:.2em;color:#b9c3c4;margin-top:-2px}
-header nav{display:flex;gap:30px}
-header nav a{color:#dfe5e4;text-decoration:none;font-weight:500;font-size:15px;position:relative}
-header nav a::after{content:"";position:absolute;left:0;right:0;bottom:-5px;height:1px;background:var(--cobre);transform:scaleX(0);transition:transform .3s;transform-origin:left}
-header nav a:hover::after{transform:scaleX(1)}
-header .btn{min-height:46px;padding:0 20px;font-size:15px}
-@media(max-width:940px){header nav{display:none}}
-@media(max-width:420px){.logo small{display:none}header .btn{padding:0 14px;font-size:14px}}
+header{position:fixed;top:0;left:0;right:0;z-index:40;transition:background .3s,border-color .3s;border-bottom:1px solid transparent}
+header.solid{background:#121212f0;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-color:var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:76px;gap:16px}
+.logo{display:flex;align-items:center;gap:10px;color:var(--chalk);text-decoration:none;font:28px Anton,sans-serif;letter-spacing:.04em}
+.logo i{width:30px;height:30px;background:var(--red);display:grid;place-items:center;clip-path:polygon(0 0,100% 0,100% 70%,70% 100%,0 100%)}
+header nav{display:flex;gap:28px}
+header nav a{color:#d6d3cd;text-decoration:none;font-weight:600;font-size:15px;text-transform:uppercase;letter-spacing:.06em}
+header nav a:hover{color:var(--red)}
+header .btn{min-height:46px;padding:0 20px;font-size:14px}
+@media(max-width:920px){header nav{display:none}}
+@media(max-width:420px){header .btn{padding:0 14px;font-size:13px}}
 </style>
 <header id="topo">
   <div class="wrap">
-    <a class="logo" href="#inicio" aria-label="Valença e Ribeiro, início"><span class="mono">V&amp;R</span><span><b>Valença &amp; Ribeiro</b><small>ADVOCACIA</small></span></a>
+    <a class="logo" href="#inicio" aria-label="Forja Training Club, início"><i><svg width="16" height="16" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7Z"/></svg></i>FORJA</a>
     <nav aria-label="Seções">
-      <a href="#areas">Áreas</a>
-      <a href="#guia">Primeira consulta</a>
-      <a href="#como">Como trabalhamos</a>
-      <a href="#escritorio">O escritório</a>
+      <a href="#modalidades">Modalidades</a>
+      <a href="#grade">Grade</a>
+      <a href="#planos">Planos</a>
       <a href="#duvidas">Dúvidas</a>
     </nav>
-    <a class="btn" href="#contato">Falar com advogado</a>
+    <a class="btn" href="#experimental">Aula grátis</a>
   </div>
 </header>
 
 <!-- ============ Hero ============ -->
 <style>
-.hero{position:relative;min-height:100vh;min-height:100svh;display:grid;align-items:end;color:#f4efe6;overflow:hidden;padding:0}
-.hero .bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.12);transition:transform 2.4s cubic-bezier(.2,.7,.2,1)}
-.hero.on .bg{transform:scale(1.02)}
-.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#0b1d24cc 0%,#0b1d2499 40%,#0b1d24f2 100%),linear-gradient(90deg,#0b1d24e6 0%,transparent 70%);z-index:1}
-.hero .wrap{position:relative;z-index:2;padding-top:150px;padding-bottom:70px;width:100%}
-.hero h1{font-size:clamp(52px,8vw,112px);font-weight:500;max-width:12ch}
-.hero p{font-size:19px;color:#cfd6d5;max-width:50ch;margin:26px 0 36px}
+.hero{padding:0;min-height:100vh;min-height:100svh;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);position:relative;overflow:hidden}
+.hero .txt{display:flex;flex-direction:column;justify-content:flex-end;padding:140px 40px 70px max(22px,calc((100vw - 1280px)/2 + 22px));position:relative;z-index:2}
+.hero h1{font-size:clamp(64px,9.6vw,150px);line-height:.92}
+.hero h1 span{display:block;overflow:hidden;padding-top:.1em}
+.hero h1 span b{display:block;font-weight:400;transform:translateY(105%);transition:transform 1s cubic-bezier(.2,.7,.2,1)}
+.hero.on h1 span b{transform:none}
+.hero.on h1 span:nth-child(2) b{transition-delay:.12s}.hero.on h1 span:nth-child(3) b{transition-delay:.24s}
+.hero p{font-size:19px;color:#c9c6c0;max-width:44ch;margin:28px 0 36px}
 .ctas{display:flex;flex-wrap:wrap;gap:14px}
-.faixa-areas{margin-top:70px;padding-top:26px;border-top:1px solid #ffffff2a;display:flex;flex-wrap:wrap;gap:12px 34px;color:#b9c3c4;font-size:14px;letter-spacing:.04em}
-.faixa-areas span{display:flex;align-items:center;gap:10px}
-.faixa-areas span::before{content:"";width:6px;height:6px;transform:rotate(45deg);background:var(--cobre)}
+.hero .foto{position:relative;overflow:hidden}
+.hero .foto img{width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.15);transform:scale(1.12);transition:transform 2s cubic-bezier(.2,.7,.2,1)}
+.hero.on .foto img{transform:scale(1)}
+.hero .foto::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--bg) 0%,transparent 35%),linear-gradient(0deg,#121212cc,transparent 40%)}
+.ao-vivo{position:absolute;right:24px;bottom:28px;z-index:3;background:#121212e6;border:1px solid var(--line);padding:14px 18px;display:flex;gap:12px;align-items:center;max-width:300px}
+.ao-vivo .ponto{width:10px;height:10px;border-radius:50%;background:var(--red);flex:none;box-shadow:0 0 0 0 #ff3b2f99;animation:pulso 1.6s infinite}
+@keyframes pulso{70%{box-shadow:0 0 0 12px #ff3b2f00}100%{box-shadow:0 0 0 0 #ff3b2f00}}
+.ao-vivo small{display:block;color:var(--soft);font-size:12px;text-transform:uppercase;letter-spacing:.1em}
+.ao-vivo b{font-size:15px}
+@media(max-width:900px){.hero{grid-template-columns:1fr;grid-template-rows:auto 60vh}.hero .txt{padding:120px 22px 40px}.hero .foto::after{background:linear-gradient(180deg,var(--bg) 0%,transparent 30%)}}
 </style>
 <section class="hero" id="inicio">
-  <img class="bg" src="imagens/biblioteca.jpg" alt="" aria-hidden="true">
-  <div class="wrap">
-    <h1 class="reveal">Seu direito, defendido com <em>estratégia.</em></h1>
-    <p class="reveal d1">Atendimento jurídico claro e próximo, do primeiro contato à solução. Você entende cada etapa do seu caso e sabe exatamente o que esperar.</p>
-    <div class="ctas reveal d2">
-      <a class="btn" href="#contato">Agendar consulta</a>
-      <a class="btn line" href="#guia">Preparar minha consulta</a>
-    </div>
-    <div class="faixa-areas reveal d3"><span>Trabalhista</span><span>Família</span><span>Previdenciário</span><span>Consumidor</span><span>Empresarial</span><span>Imobiliário</span></div>
+  <div class="txt">
+    <h1 aria-label="Forje a sua melhor versão"><span><b>Forje a</b></span><span><b>sua melhor</b></span><span><b><em>versão.</em></b></span></h1>
+    <p>Treino com método, coaches presentes e uma comunidade que puxa você para cima. Do primeiro dia ao seu próximo recorde.</p>
+    <div class="ctas"><a class="btn" href="#experimental">Agendar aula grátis</a><a class="btn line" href="#grade">Ver grade de aulas</a></div>
+  </div>
+  <div class="foto">
+    <img src="imagens/hero.jpg" alt="Mulher concentrada se preparando para um agachamento com barra" fetchpriority="high">
+    <div class="ao-vivo" aria-live="polite"><span class="ponto"></span><div><small id="av-rotulo">Próxima aula</small><b id="av-texto">—</b></div></div>
   </div>
 </section>
 
-<!-- ============ Áreas ============ -->
+<!-- ============ Faixa ============ -->
 <style>
-.cab{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:50px}
-.areas-g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--line);border-left:1px solid var(--line)}
-.area{position:relative;padding:38px 34px 34px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--card);overflow:hidden;transition:color .45s}
-.area::before{content:"";position:absolute;inset:0;background:var(--petro);transform:translateY(101%);transition:transform .55s cubic-bezier(.2,.7,.2,1);z-index:0}
-.area:hover::before,.area:focus-within::before{transform:none}
-.area:hover,.area:focus-within{color:#f4efe6}
-.area>*{position:relative;z-index:1}
-.area .num{font:italic 500 15px "Bodoni Moda",serif;color:var(--cobre)}
-.area svg{display:block;margin:26px 0 20px}
-.area h3{font-size:30px;margin-bottom:10px}
-.area p{margin:0;color:var(--soft);font-size:15.5px;transition:color .45s}
-.area:hover p,.area:focus-within p{color:#c7cfce}
-.area a{display:inline-flex;gap:8px;align-items:center;margin-top:20px;color:inherit;font-weight:600;text-decoration:none;font-size:15px}
-.area a span{border-bottom:1px solid var(--cobre)}
-@media(max-width:980px){.areas-g{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:620px){.areas-g{grid-template-columns:1fr}}
+.faixa{background:var(--red);overflow:hidden;padding:18px 0;border-top:1px solid #0002}
+.faixa .trilho{display:flex;width:max-content;animation:corre 26s linear infinite}
+.faixa span{font:clamp(28px,3.4vw,44px) Anton,sans-serif;text-transform:uppercase;padding:0 22px;display:flex;align-items:center;gap:44px;white-space:nowrap;color:#fff}
+.faixa span::after{content:"";width:16px;height:16px;background:#121212;transform:rotate(45deg)}
+@keyframes corre{to{transform:translateX(-50%)}}
 </style>
-<section id="areas">
+<div class="faixa" aria-hidden="true"><div class="trilho" id="trilho"></div></div>
+
+<!-- ============ Modalidades ============ -->
+<style>
+.mods{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:50px}
+.mod{position:relative;aspect-ratio:3/4.4;overflow:hidden;background:#000;isolation:isolate}
+.mod img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:grayscale(.85) brightness(.7);transition:filter .6s,transform 1s cubic-bezier(.2,.7,.2,1)}
+.mod:hover img,.mod:focus-within img{filter:grayscale(0) brightness(.55);transform:scale(1.06)}
+.mod .c{position:absolute;inset:auto 0 0;padding:24px;z-index:1;background:linear-gradient(0deg,#000d,transparent)}
+.mod .n{font:16px Anton,sans-serif;color:var(--red)}
+.mod h3{font-size:clamp(32px,3vw,42px);margin:6px 0 8px}
+.mod p{margin:0;color:#d6d3cd;font-size:15px;max-height:0;opacity:0;overflow:hidden;transition:max-height .5s,opacity .5s}
+.mod:hover p,.mod:focus-within p{max-height:120px;opacity:1}
+.mod .nivel{display:flex;gap:4px;margin-top:12px}
+.mod .nivel i{width:22px;height:5px;background:#ffffff33}.mod .nivel i.on{background:var(--red)}
+@media(max-width:980px){.mods{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.mods{grid-template-columns:1fr}.mod{aspect-ratio:4/3.4}.mod p{max-height:none;opacity:1}}
+</style>
+<section id="modalidades">
+  <div class="wrap">
+    <div class="reveal"><div class="tag">MODALIDADES</div><h2>Escolha seu <em>estilo</em> de treino</h2></div>
+    <div class="mods" id="mods"></div>
+  </div>
+</section>
+
+<!-- ============ Grade de aulas ============ -->
+<style>
+.grade{background:var(--bg2)}
+.cab{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:34px}
+.dias{display:flex;gap:6px;flex-wrap:wrap}
+.dias button{min-width:64px;min-height:64px;padding:8px 10px;border:1px solid var(--line);background:var(--card);color:var(--chalk);cursor:pointer;display:grid;place-items:center;font:800 13px Archivo,sans-serif;text-transform:uppercase;letter-spacing:.08em;transition:all .2s;position:relative}
+.dias button b{font:24px Anton,sans-serif;display:block;letter-spacing:0}
+.dias button[aria-pressed=true]{background:var(--red);border-color:var(--red)}
+.dias button .hj{position:absolute;top:-8px;left:50%;transform:translateX(-50%);background:var(--chalk);color:var(--bg);font-size:10px;padding:1px 6px}
+.filtro{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}
+.filtro button{min-height:40px;padding:0 14px;border:1px solid var(--line);background:transparent;color:var(--soft);font:700 13px Archivo,sans-serif;cursor:pointer;text-transform:uppercase;letter-spacing:.06em}
+.filtro button[aria-pressed=true]{color:var(--chalk);border-color:var(--chalk)}
+.aulas{display:grid;gap:8px}
+.aula{display:grid;grid-template-columns:110px minmax(0,1.4fr) minmax(0,1fr) 130px 150px;gap:18px;align-items:center;padding:16px 20px;background:var(--card);border-left:4px solid transparent;transition:background .2s,border-color .2s;animation:sobe .45s both}
+.aula:hover{background:#262626}
+.aula.prox{border-left-color:var(--red);background:#2a1a19}
+.aula.passou{opacity:.42}
+@keyframes sobe{from{opacity:0;transform:translateY(10px)}}
+.aula .hora{font:30px Anton,sans-serif}
+.aula .nome{font-weight:800;font-size:17px;text-transform:uppercase;letter-spacing:.03em}
+.aula .nome small{display:block;font-weight:500;color:var(--soft);text-transform:none;letter-spacing:0;font-size:14px}
+.aula .coach{color:#d6d3cd;font-size:15px}
+.int{display:flex;gap:3px;align-items:center}
+.int i{width:14px;height:14px;background:#ffffff22;transform:skewX(-12deg)}.int i.on{background:var(--red)}
+.int span{margin-left:8px;font-size:12px;color:var(--soft);text-transform:uppercase;letter-spacing:.06em}
+.aula a{justify-self:end;color:var(--chalk);font-weight:800;font-size:13px;text-transform:uppercase;letter-spacing:.06em;text-decoration:none;border:1px solid var(--chalk);padding:10px 14px;min-height:44px;display:inline-flex;align-items:center}
+.aula a:hover{background:var(--chalk);color:var(--bg)}
+.badge-prox{display:inline-block;background:var(--red);color:#fff;font-size:11px;font-weight:800;padding:2px 7px;margin-left:8px;letter-spacing:.08em;vertical-align:middle}
+.vazio{padding:40px;text-align:center;color:var(--soft);background:var(--card)}
+@media(max-width:900px){.aula{grid-template-columns:80px minmax(0,1fr) auto;grid-template-areas:"h n a" "h c i"}.aula .hora{grid-area:h;font-size:26px}.aula .nome{grid-area:n}.aula .coach{grid-area:c}.aula .int{grid-area:i;justify-self:end}.aula a{grid-area:a}}
+@media(max-width:520px){.dias button{min-width:52px;min-height:58px}.aula{grid-template-columns:64px minmax(0,1fr);grid-template-areas:"h n" "h c" "i a"}.aula a{justify-self:end}.aula .int{justify-self:start}}
+</style>
+<section class="grade" id="grade">
   <div class="wrap">
     <div class="cab">
-      <div class="reveal"><div class="kicker">Áreas de atuação</div><h2>Onde podemos <em>ajudar</em></h2></div>
-      <p class="lead reveal d1" style="max-width:44ch">Cada área tem um advogado responsável, que acompanha o seu caso do início ao fim.</p>
+      <div class="reveal"><div class="tag">GRADE DE AULAS</div><h2>Bora <em>treinar</em> hoje?</h2></div>
+      <div class="dias reveal d1" id="dias" role="group" aria-label="Dia da semana"></div>
     </div>
-    <div class="areas-g reveal" id="areas-g"></div>
+    <div class="filtro" id="filtro" role="group" aria-label="Filtrar modalidade"></div>
+    <div class="aulas" id="aulas" aria-live="polite"></div>
   </div>
 </section>
 
-<!-- ============ Guia da primeira consulta ============ -->
+<!-- ============ Números ============ -->
 <style>
-.guia{background:var(--petro);color:#f4efe6;position:relative;overflow:hidden}
-.guia::after{content:"§";position:absolute;right:-40px;top:-120px;font:italic 500 560px/1 "Bodoni Moda",serif;color:#ffffff07;pointer-events:none}
-.guia .wrap{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:64px;align-items:start}
-.guia .lead{color:#c3cccc}
-.passos-g{list-style:none;padding:0;margin:34px 0 0;display:grid;gap:14px}
-.passos-g li{display:flex;gap:14px;align-items:center;color:#9fabac;font-weight:500;transition:color .3s}
-.passos-g li i{width:34px;height:34px;border-radius:50%;border:1px solid #ffffff33;display:grid;place-items:center;font-style:normal;font-size:14px;transition:all .3s}
-.passos-g li.on{color:#f4efe6}.passos-g li.on i{background:var(--cobre);border-color:var(--cobre);color:#fff}
-.painel{background:var(--card);color:var(--ink);border-radius:6px;padding:38px;box-shadow:0 40px 80px #0006;min-height:520px;display:flex;flex-direction:column}
-.painel h3{font-size:clamp(26px,2.8vw,34px);margin-bottom:6px}
-.painel .sub{color:var(--soft);margin:0 0 24px}
-.opc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
-.opc.lista{grid-template-columns:1fr}
-.opc button{display:flex;align-items:center;gap:12px;min-height:60px;padding:12px 16px;border:1px solid var(--line);background:var(--ivory);color:var(--ink);font:500 15.5px "Work Sans",sans-serif;text-align:left;cursor:pointer;border-radius:4px;transition:border-color .25s,transform .25s,background .25s}
-.opc button:hover{border-color:var(--cobre);transform:translateY(-2px)}
-.opc button svg{flex:none}
-.anim{animation:entra .5s both}
-@keyframes entra{from{opacity:0;transform:translateY(16px)}}
-.res-topo{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:6px}
-.tag{font-size:12.5px;font-weight:600;padding:5px 10px;border-radius:999px;background:var(--ivory);border:1px solid var(--line);color:var(--cobre-d)}
-.analisa{background:var(--ivory);border-left:3px solid var(--cobre);padding:14px 18px;margin:16px 0 22px;font-size:15px}
-.docs-cab{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;font-weight:600}
-.docs-cab span{font-size:14px;color:var(--soft);font-weight:500}
-.barra{height:4px;background:var(--line);margin-bottom:14px}.barra i{display:block;height:100%;background:var(--cobre);transition:width .4s}
-.docs{list-style:none;padding:0;margin:0 0 22px;display:grid;gap:4px}
-.docs label{display:flex;align-items:flex-start;gap:12px;padding:10px 4px;cursor:pointer;border-bottom:1px solid var(--line);font-size:15px}
-.docs input{width:20px;height:20px;margin-top:2px;accent-color:var(--cobre);flex:none}
-.docs input:checked+span{color:var(--soft);text-decoration:line-through}
-.acoes{display:flex;flex-wrap:wrap;gap:10px;margin-top:auto}
-.voltar{background:none;border:0;color:var(--soft);font:600 14px "Work Sans",sans-serif;cursor:pointer;min-height:44px;padding:0 6px}
-.aviso{font-size:12.5px;color:var(--soft);margin:16px 0 0}
-@media(max-width:960px){.guia .wrap{grid-template-columns:1fr;gap:36px}.passos-g{display:none}}
-@media(max-width:520px){.painel{padding:24px}.opc{grid-template-columns:1fr}}
+.banda{position:relative;padding:150px 0;overflow:hidden}
+.banda img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:grayscale(.6) brightness(.35)}
+.banda .wrap{position:relative;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:30px}
+.banda b{display:block;font:clamp(56px,7vw,96px)/1 Anton,sans-serif;color:var(--chalk)}
+.banda b em{font-style:normal;color:var(--red)}
+.banda span{color:#d6d3cd;font-weight:600;text-transform:uppercase;letter-spacing:.08em;font-size:13px}
+@media(max-width:820px){.banda .wrap{grid-template-columns:1fr 1fr}}
 </style>
-<section class="guia" id="guia">
+<section class="banda" aria-label="A Forja em números">
+  <img src="imagens/cordas.jpg" alt="" aria-hidden="true" loading="lazy">
   <div class="wrap">
-    <div class="reveal">
-      <div class="kicker" style="color:var(--cobre)">Guia da primeira consulta</div>
-      <h2 style="color:#f4efe6">Chegue à consulta <em>preparado</em></h2>
-      <p class="lead" style="margin-top:20px">Em três passos, veja o que o advogado vai analisar no seu caso e quais documentos separar. No fim, envie o resumo para o escritório.</p>
-      <ol class="passos-g" id="passos-g">
-        <li><i>1</i>Escolha a área</li>
-        <li><i>2</i>Conte a situação</li>
-        <li><i>3</i>Separe os documentos</li>
-      </ol>
-    </div>
-    <div class="painel reveal d1" id="painel" aria-live="polite"></div>
+    <div class="reveal"><b><span data-conta="aulas">0</span><em>+</em></b><span>aulas por semana</span></div>
+    <div class="reveal d1"><b><span data-conta="mods">0</span></b><span>modalidades</span></div>
+    <div class="reveal d2"><b>6<em>h</em></b><span>abrimos cedo</span></div>
+    <div class="reveal d3"><b>23<em>h</em></b><span>fechamos tarde</span></div>
   </div>
 </section>
 
-<!-- ============ Como trabalhamos ============ -->
+<!-- ============ Planos ============ -->
 <style>
-.etapas{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;counter-reset:e}
-.et{padding:0 28px 0 0;position:relative}
-.et .n{font:italic 500 64px/1 "Bodoni Moda",serif;color:var(--cobre);display:block;margin-bottom:18px}
-.et h3{font-size:26px;margin-bottom:8px}
-.et p{margin:0;color:var(--soft);font-size:15.5px}
-.et::after{content:"";position:absolute;top:32px;left:84px;right:20px;height:1px;background:var(--line)}
-.et:last-child::after{display:none}
-@media(max-width:900px){.etapas{grid-template-columns:1fr 1fr;row-gap:40px}.et::after{display:none}}
-@media(max-width:520px){.etapas{grid-template-columns:1fr}}
+.toggle{display:inline-flex;border:1px solid var(--line);padding:4px;background:var(--card)}
+.toggle button{min-height:46px;padding:0 20px;border:0;background:transparent;color:var(--soft);font:800 14px Archivo,sans-serif;cursor:pointer;text-transform:uppercase;letter-spacing:.06em}
+.toggle button[aria-pressed=true]{background:var(--chalk);color:var(--bg)}
+.toggle .eco{color:var(--red);margin-left:6px}
+.toggle button[aria-pressed=true] .eco{color:var(--red-d)}
+.planos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:40px;align-items:stretch}
+.plano{background:var(--card);padding:34px;display:flex;flex-direction:column;gap:14px;border:1px solid var(--line);position:relative}
+.plano.top{background:var(--chalk);color:var(--bg);border-color:var(--chalk);transform:translateY(-14px)}
+.plano.top .sub,.plano.top li{color:#4a4743}
+.plano .fita{position:absolute;top:-14px;left:34px;background:var(--red);color:#fff;font-weight:800;font-size:12px;letter-spacing:.1em;padding:6px 12px;text-transform:uppercase}
+.plano h3{font-size:40px}
+.plano .sub{color:var(--soft);margin:0;font-size:15px}
+.preco{display:flex;align-items:baseline;gap:6px;margin:8px 0}
+.preco small{font-weight:700;font-size:16px}
+.preco b{font:64px/1 Anton,sans-serif;transition:opacity .2s}
+.preco span{color:var(--soft);font-size:14px}
+.plano.top .preco span{color:#6b6762}
+.economia{font-size:13px;font-weight:800;color:var(--red);min-height:20px;text-transform:uppercase;letter-spacing:.05em}
+.plano ul{list-style:none;margin:0;padding:0;display:grid;gap:10px;font-size:15px;color:#d6d3cd}
+.plano li{display:flex;gap:10px;align-items:flex-start}
+.plano li::before{content:"";flex:none;width:14px;height:8px;border-left:2.5px solid var(--red);border-bottom:2.5px solid var(--red);transform:rotate(-45deg);margin-top:5px}
+.plano .btn{margin-top:auto;width:100%}
+.plano:not(.top) .btn{background:transparent;box-shadow:inset 0 0 0 2px var(--chalk);clip-path:none}
+.plano:not(.top) .btn:hover{background:var(--chalk);color:var(--bg)}
+.obs{color:var(--soft);font-size:13px;margin-top:26px}
+@media(max-width:940px){.planos{grid-template-columns:1fr}.plano.top{transform:none}}
 </style>
-<section id="como">
+<section id="planos">
   <div class="wrap">
-    <div class="cab reveal"><div><div class="kicker">Como trabalhamos</div><h2>Transparência em <em>cada etapa</em></h2></div><img src="imagens/assinatura.jpg" alt="Advogado assinando documento" loading="lazy" style="width:min(380px,100%);aspect-ratio:16/9;object-fit:cover"></div>
-    <div class="etapas">
-      <div class="et reveal"><span class="n">01</span><h3>Escuta</h3><p>Entendemos sua situação com calma, presencialmente ou por vídeo.</p></div>
-      <div class="et reveal d1"><span class="n">02</span><h3>Análise</h3><p>Estudamos documentos e caminhos possíveis, com riscos explicados.</p></div>
-      <div class="et reveal d2"><span class="n">03</span><h3>Estratégia</h3><p>Você recebe um plano claro, com prazos e honorários por escrito.</p></div>
-      <div class="et reveal d3"><span class="n">04</span><h3>Acompanhamento</h3><p>Atualizações a cada movimentação do processo, sem você precisar cobrar.</p></div>
+    <div class="cab">
+      <div class="reveal"><div class="tag">PLANOS</div><h2>Sem letra <em>miúda</em></h2></div>
+      <div class="toggle reveal d1" id="toggle" role="group" aria-label="Período do plano"><button type="button" data-p="mensal" aria-pressed="true">Mensal</button><button type="button" data-p="anual" aria-pressed="false">Anual <span class="eco">-20%</span></button></div>
     </div>
+    <div class="planos" id="planos-g"></div>
+    <p class="obs">Valores ilustrativos deste projeto conceito. Sem taxa de matrícula na primeira semana.</p>
   </div>
 </section>
 
-<!-- ============ O escritório ============ -->
+<!-- ============ Aula experimental ============ -->
 <style>
-.escr{background:var(--card)}
-.escr .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:72px;align-items:center}
-.moldura{position:relative}
-.moldura .a{aspect-ratio:4/5;overflow:hidden}
-.moldura .a img{width:100%;height:100%;object-fit:cover}
-.moldura .b{position:absolute;right:-30px;bottom:-30px;width:46%;aspect-ratio:1;overflow:hidden;border:8px solid var(--card);box-shadow:0 30px 60px #0003}
-.moldura .b img{width:100%;height:100%;object-fit:cover}
-.moldura::before{content:"";position:absolute;left:-18px;top:-18px;width:60%;height:60%;border:1px solid var(--cobre);z-index:0}
-.moldura .a{position:relative;z-index:1}
-.valores{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:36px}
-.valores b{display:block;font:600 24px "Bodoni Moda",serif;margin-bottom:6px}
-.valores span{color:var(--soft);font-size:15px}
-.cit{font:italic 500 clamp(22px,2.4vw,28px)/1.35 "Bodoni Moda",serif;border-left:2px solid var(--cobre);padding-left:22px;margin:30px 0 0}
-@media(max-width:940px){.escr .wrap{grid-template-columns:1fr;gap:70px}.moldura{max-width:480px;margin-right:30px}}
-@media(max-width:480px){.valores{grid-template-columns:1fr}}
-</style>
-<section class="escr" id="escritorio">
-  <div class="wrap">
-    <div class="moldura reveal">
-      <div class="a"><img src="imagens/reuniao.jpg" alt="Advogados em reunião com cliente em sala de escritório" loading="lazy"></div>
-      <div class="b"><img src="imagens/justica.jpg" alt="Estátua da justiça segurando a balança" loading="lazy"></div>
-    </div>
-    <div class="reveal d1">
-      <div class="kicker">O escritório</div>
-      <h2>Direito explicado em <em>linguagem simples</em></h2>
-      <p class="lead" style="margin-top:22px">Acreditamos que ninguém deve sair de uma reunião com mais dúvidas do que entrou. Por isso, cada orientação vem com o porquê, os riscos e os próximos passos.</p>
-      <div class="valores">
-        <div><b>Sigilo</b><span>Suas informações tratadas com absoluta confidencialidade.</span></div>
-        <div><b>Clareza</b><span>Honorários e prazos combinados por escrito, antes de começar.</span></div>
-        <div><b>Proximidade</b><span>Contato direto com o advogado responsável pelo seu caso.</span></div>
-        <div><b>Alcance</b><span>Atendimento presencial e online, para todo o Brasil.</span></div>
-      </div>
-      <p class="cit">“Uma boa defesa começa por entender a pessoa por trás do processo.”</p>
-    </div>
-  </div>
-</section>
-
-<!-- ============ Dúvidas ============ -->
-<style>
-.faq .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:70px}
-details{border-bottom:1px solid var(--line)}
-summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:16px;align-items:center;min-height:74px;font:600 22px "Bodoni Moda",serif}
-summary::-webkit-details-marker{display:none}
-summary::after{content:"";flex:none;width:14px;height:14px;border-right:1.5px solid var(--cobre);border-bottom:1.5px solid var(--cobre);transform:rotate(45deg) translate(-3px,-3px);transition:transform .3s}
-details[open] summary::after{transform:rotate(225deg)}
-details p{margin:0 0 24px;color:var(--soft);max-width:62ch}
-@media(max-width:860px){.faq .wrap{grid-template-columns:1fr;gap:20px}}
-</style>
-<section class="faq" id="duvidas">
-  <div class="wrap">
-    <div class="reveal"><div class="kicker">Dúvidas</div><h2>Perguntas <em>frequentes</em></h2></div>
-    <div class="reveal d1" id="faq"></div>
-  </div>
-</section>
-
-<!-- ============ Contato ============ -->
-<style>
-.contato{background:var(--petro);color:#f4efe6}
-.contato .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:70px;align-items:center}
-.contato .lead{color:#c3cccc}
-.info{list-style:none;padding:0;margin:32px 0 0;display:grid;gap:18px}
-.info li{display:flex;gap:16px;align-items:center;color:#dfe5e4}
-.info i{flex:none;width:46px;height:46px;border:1px solid #c27c5288;display:grid;place-items:center}
-form.ct{background:var(--card);color:var(--ink);border-radius:6px;padding:38px;display:grid;gap:18px;box-shadow:0 40px 80px #0005}
-form.ct label{display:grid;gap:7px;font-weight:600;font-size:14px}
-form.ct input,form.ct select,form.ct textarea{font:16px "Work Sans",sans-serif;padding:13px 15px;border-radius:4px;border:1px solid var(--line);background:var(--ivory);color:var(--ink);width:100%;min-height:52px}
-form.ct textarea{min-height:110px;resize:vertical}
+.exp{padding:0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);background:var(--bg2)}
+.exp .foto{position:relative;min-height:560px;overflow:hidden}
+.exp .foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:grayscale(.3) brightness(.8)}
+.exp .foto::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent 60%,var(--bg2))}
+.exp .form{padding:90px max(22px,calc((100vw - 1280px)/2 + 22px)) 90px 50px}
+.exp h2{font-size:clamp(44px,5.6vw,80px)}
+form.f{display:grid;gap:16px;margin-top:30px}
+form.f label{display:grid;gap:7px;font-weight:700;font-size:13px;text-transform:uppercase;letter-spacing:.08em;color:#d6d3cd}
+form.f input,form.f select{font:16px Archivo,sans-serif;min-height:54px;padding:0 16px;border:1px solid var(--line);background:var(--card);color:var(--chalk);width:100%;border-radius:0}
 .r2{display:grid;grid-template-columns:1fr 1fr;gap:14px;align-items:start}
-.check{display:flex!important;grid-template-columns:none!important;gap:10px!important;align-items:flex-start;font-weight:400!important;font-size:13.5px!important;color:var(--soft)}
-.check input{width:18px!important;min-height:0!important;height:18px;margin-top:2px;accent-color:var(--cobre)}
-.err{color:#c0392b;font-size:13px;min-height:1em;font-weight:500;margin:0}
-.ok{display:none;background:#e6efef;color:#12303a;padding:14px;font-size:14px;border-radius:4px}
-.ok a{color:inherit;font-weight:700}
-@media(max-width:920px){.contato .wrap{grid-template-columns:1fr}}
-@media(max-width:480px){form.ct{padding:24px}.r2{grid-template-columns:1fr}}
+.err{color:#ff8a80;font-size:13px;min-height:1em;font-weight:600;text-transform:none;letter-spacing:0}
+.ok{display:none;background:#2a1a19;border-left:4px solid var(--red);padding:14px;font-size:14px}
+.ok a{color:var(--chalk);font-weight:800}
+@media(max-width:900px){.exp{grid-template-columns:1fr}.exp .foto{min-height:320px}.exp .foto::after{background:linear-gradient(0deg,var(--bg2),transparent 50%)}.exp .form{padding:40px 22px 90px}}
+@media(max-width:480px){.r2{grid-template-columns:1fr}}
 </style>
-<section class="contato" id="contato">
-  <div class="wrap">
-    <div class="reveal">
-      <div class="kicker" style="color:var(--cobre)">Contato</div>
-      <h2 style="color:#f4efe6">Vamos conversar sobre o <em>seu caso</em></h2>
-      <p class="lead" style="margin-top:20px">Conte brevemente o que aconteceu. Um advogado da área retorna para agendar sua consulta.</p>
-      <ul class="info">
-        <li><i><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#c27c52" stroke-width="1.6" aria-hidden="true"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12Z"/><circle cx="12" cy="9" r="2.5"/></svg></i><span id="i-end"></span></li>
-        <li><i><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#c27c52" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></i><span id="i-hor"></span></li>
-        <li><i><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#c27c52" stroke-width="1.6" aria-hidden="true"><rect x="3" y="6" width="13" height="12" rx="2"/><path d="M16 10l5-3v10l-5-3"/></svg></i><span>Consultas presenciais ou por videochamada</span></li>
-      </ul>
-    </div>
-    <form class="ct reveal d1" id="form" novalidate>
+<section class="exp" id="experimental">
+  <div class="foto"><img src="imagens/costas.jpg" alt="Mulher fazendo desenvolvimento com barra no rack" loading="lazy"></div>
+  <div class="form reveal">
+    <div class="tag">AULA EXPERIMENTAL</div>
+    <h2>Seu primeiro treino é <em>por nossa conta</em></h2>
+    <p class="lead" style="margin-top:18px">Escolha a modalidade e o dia. Um coach acompanha você do aquecimento ao último exercício.</p>
+    <form class="f" id="form" novalidate>
       <div class="r2">
-        <label>Nome<input id="f-nome" autocomplete="name" placeholder="Seu nome completo"><span class="err" id="e-nome"></span></label>
+        <label>Nome<input id="f-nome" autocomplete="name" placeholder="Seu nome"><span class="err" id="e-nome"></span></label>
         <label>WhatsApp<input id="f-tel" inputmode="tel" autocomplete="tel" placeholder="(00) 00000-0000"><span class="err" id="e-tel"></span></label>
       </div>
-      <label>Área<select id="f-area"></select></label>
-      <label>Resumo do caso<textarea id="f-msg" placeholder="Conte em poucas linhas o que aconteceu"></textarea></label>
-      <label class="check"><input type="checkbox" id="f-lgpd"><span>Autorizo o uso destes dados apenas para retorno do escritório, conforme a LGPD.</span></label>
-      <p class="err" id="e-lgpd"></p>
-      <button class="btn petro" type="submit" style="width:100%">Enviar pelo WhatsApp</button>
+      <div class="r2">
+        <label>Modalidade<select id="f-mod"></select></label>
+        <label>Dia<select id="f-dia"></select></label>
+      </div>
+      <button class="btn" type="submit" style="width:100%">Quero minha aula grátis</button>
       <div class="ok" id="ok" role="status"></div>
     </form>
   </div>
 </section>
 
+<!-- ============ Dúvidas ============ -->
+<style>
+.faq .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:60px}
+details{border-bottom:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:16px;align-items:center;min-height:72px;font-weight:800;font-size:18px;text-transform:uppercase;letter-spacing:.02em}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font:32px Anton,sans-serif;color:var(--red);transition:transform .3s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{margin:0 0 22px;color:var(--soft);max-width:60ch}
+@media(max-width:860px){.faq .wrap{grid-template-columns:1fr;gap:20px}}
+</style>
+<section class="faq" id="duvidas">
+  <div class="wrap">
+    <div class="reveal"><div class="tag">DÚVIDAS</div><h2>Antes de <em>começar</em></h2></div>
+    <div class="reveal d1" id="faq"></div>
+  </div>
+</section>
+
 <!-- ============ Rodapé ============ -->
 <style>
-footer{background:#0b1d24;color:#94a2a4;padding:56px 0 30px;font-size:15px}
+footer{border-top:1px solid var(--line);padding:56px 0 30px;color:var(--soft);font-size:15px}
 footer .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px}
-footer h4{color:#f4efe6;font:600 14px "Work Sans",sans-serif;margin:0 0 12px;letter-spacing:.04em}
+footer h4{color:var(--chalk);font:800 13px Archivo,sans-serif;margin:0 0 12px;text-transform:uppercase;letter-spacing:.1em}
 footer ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
-footer a{color:#dfe5e4;text-decoration:none}footer a:hover{color:var(--cobre)}
-.cred{border-top:1px solid #ffffff14;margin-top:40px;padding-top:22px;font-size:13px;color:#6f7f82;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
-.wa{position:fixed;right:20px;bottom:20px;z-index:30;width:60px;height:60px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 12px 28px #0004;transition:transform .25s}
+footer a{color:#d6d3cd;text-decoration:none}footer a:hover{color:var(--red)}
+.cred{border-top:1px solid var(--line);margin-top:40px;padding-top:22px;font-size:13px;color:#77746f;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.wa{position:fixed;right:20px;bottom:20px;z-index:30;width:60px;height:60px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 12px 28px #0006;transition:transform .25s}
 .wa:hover{transform:scale(1.08)}
 @media(max-width:760px){footer .cols{grid-template-columns:1fr}}
 </style>
 <footer>
   <div class="wrap">
     <div class="cols">
-      <div><a class="logo" href="#inicio" style="color:#f4efe6"><span class="mono">V&amp;R</span><span><b>Valença &amp; Ribeiro</b><small>ADVOCACIA</small></span></a><p style="margin:16px 0 0;max-width:40ch">Este site tem caráter informativo e segue as regras de publicidade da advocacia (Provimento 205/2021 da OAB).</p></div>
-      <div><h4>Navegue</h4><ul><li><a href="#areas">Áreas de atuação</a></li><li><a href="#guia">Guia da primeira consulta</a></li><li><a href="#escritorio">O escritório</a></li><li><a href="#contato">Contato</a></li></ul></div>
-      <div><h4>Registro</h4><ul><li>Sociedade de advogados e inscrição na OAB informadas no site real</li></ul></div>
+      <div><a class="logo" href="#inicio"><i><svg width="16" height="16" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7Z"/></svg></i>FORJA</a><p style="margin:14px 0 0;max-width:36ch">Training club de musculação, funcional, cross e força.</p></div>
+      <div><h4>Horários</h4><ul id="horarios"></ul></div>
+      <div><h4>Endereço</h4><ul><li id="i-end"></li><li id="i-ig"></li></ul></div>
     </div>
-    <div class="cred"><span>© <span id="ano"></span> Valença &amp; Ribeiro Advocacia · Projeto conceito de portfólio</span><span>Fotos: Unsplash (Giammarco Boscaro, Vitaly Gariev, Scott Graham, Tingey Injury Law Firm)</span></div>
+    <div class="cred"><span>© <span id="ano"></span> Forja Training Club · Projeto conceito de portfólio</span><span>Fotos: Unsplash (Sushil Ghimire, Victor Freitas, John Arano, Karsten Winegeart, Rodrigo Rodrigues)</span></div>
   </div>
 </footer>
 <a class="wa" id="wa" href="#" target="_blank" rel="noopener" aria-label="Falar pelo WhatsApp"><svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M12 2a10 10 0 0 0-8.7 15l-1.3 5 5.1-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .3-3.3-.7-2.8-1.2-4.6-4.1-4.7-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.2 1.4 2.5 1.5.3.2.5.1.7-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg></a>
@@ -333,156 +317,153 @@ footer a{color:#dfe5e4;text-decoration:none}footer a:hover{color:var(--cobre)}
 /* =========================================================
    CONFIGURAÇÃO — edite só esta parte
    ========================================================= */
-const ESCRITORIO = {
+const ACADEMIA = {
   whatsapp: "5585900000000",               // DDI + DDD + número, só dígitos
-  endereco: "Av. Santos Dumont, 1500 · Sala 1204",
-  horario: "Seg a sex, 8h às 18h"
+  endereco: "Rua do Ferro, 88 · Centro",
+  instagram: "@forja.club",
+  horarios: ["Seg a sex · 6h às 23h","Sábado · 8h às 14h","Domingo · fechado"]
 };
 
-/* Áreas, situações e documentos do guia */
-const AREAS = [
-  {id:"trab", nome:"Trabalhista", icone:"pasta", desc:"Rescisões, horas extras, assédio e direitos do trabalhador.",
-   casos:[
-    {t:"Fui demitido e quero conferir minha rescisão", a:"Se as verbas rescisórias foram pagas corretamente e no prazo, e se houve direitos não pagos durante o contrato.", d:["Carteira de trabalho (física ou digital)","Termo de rescisão (TRCT)","Últimos contracheques","Extrato do FGTS","Contrato de trabalho, se tiver"]},
-    {t:"Fazia horas extras que não eram pagas", a:"A jornada real cumprida, os registros de ponto e o que foi efetivamente pago.", d:["Contracheques do período","Espelhos de ponto, se tiver","Mensagens ou e-mails com horários","Nome de colegas que podem confirmar"]},
-    {t:"Sofri assédio ou tratamento abusivo", a:"Os fatos, com quem e quando aconteceram, e quais provas e testemunhas existem.", d:["Prints de mensagens e e-mails","Relato por escrito com datas","Nome de testemunhas","Atestados médicos, se houver"]}]},
-  {id:"fam", nome:"Família", icone:"casa", desc:"Divórcio, guarda, pensão alimentícia e inventário.",
-   casos:[
-    {t:"Quero me divorciar", a:"Se há acordo entre as partes, filhos menores e bens a dividir, para indicar o caminho mais simples.", d:["Certidão de casamento","Documentos pessoais (RG e CPF)","Certidão de nascimento dos filhos","Documentos dos bens (imóveis, veículos)"]},
-    {t:"Preciso pedir ou revisar pensão", a:"As necessidades de quem recebe e a capacidade de quem paga.", d:["Certidão de nascimento da criança","Comprovantes de despesas (escola, saúde)","Comprovante de renda, se tiver","Decisão anterior de pensão, se houver"]},
-    {t:"Inventário de um familiar", a:"Os bens deixados, os herdeiros e se é possível fazer em cartório.", d:["Certidão de óbito","Documentos dos herdeiros","Documentos dos bens","Testamento, se houver"]}]},
-  {id:"prev", nome:"Previdenciário", icone:"escudo", desc:"Aposentadorias, auxílios e revisões junto ao INSS.",
-   casos:[
-    {t:"Quero saber se já posso me aposentar", a:"Seu tempo de contribuição e as regras de transição que se aplicam a você.", d:["Extrato do CNIS (Meu INSS)","Carteiras de trabalho","Carnês de contribuição, se tiver","Documentos pessoais"]},
-    {t:"Meu benefício foi negado", a:"O motivo da negativa e se cabe recurso ou ação judicial.", d:["Carta de indeferimento do INSS","Número do benefício","Laudos e exames, se for por saúde","Extrato do CNIS"]}]},
-  {id:"cons", nome:"Consumidor", icone:"sacola", desc:"Cobranças indevidas, produtos com defeito e negativação.",
-   casos:[
-    {t:"Cobrança indevida ou nome negativado", a:"Se a dívida existe, se foi cobrada corretamente e se cabe indenização.", d:["Faturas e boletos","Comprovante da negativação","Protocolos de atendimento","Prints de conversas com a empresa"]},
-    {t:"Produto ou serviço com problema", a:"O defeito, o prazo de garantia e as tentativas de solução com a empresa.", d:["Nota fiscal","Fotos do problema","Protocolos e e-mails","Ordem de serviço, se houver"]}]},
-  {id:"emp", nome:"Empresarial", icone:"predio", desc:"Contratos, abertura de empresa e cobranças.",
-   casos:[
-    {t:"Preciso de um contrato bem feito", a:"O tipo de negócio, os riscos envolvidos e as cláusulas que protegem você.", d:["Dados das partes","Minuta ou modelo atual, se tiver","Valores e prazos combinados"]},
-    {t:"Um cliente não paga o que deve", a:"Os documentos da dívida e a melhor forma de cobrança.", d:["Contrato ou pedido","Notas fiscais","Comprovantes de entrega","Conversas sobre o pagamento"]}]},
-  {id:"imob", nome:"Imobiliário", icone:"chave", desc:"Compra e venda, aluguel, usucapião e regularização.",
-   casos:[
-    {t:"Vou comprar um imóvel", a:"A situação do imóvel e do vendedor, para evitar surpresas depois da compra.", d:["Matrícula atualizada do imóvel","Documentos do vendedor","Proposta ou contrato","Certidões de débitos (IPTU, condomínio)"]},
-    {t:"Problema com aluguel", a:"O contrato, os pagamentos e o que a lei prevê para a sua situação.", d:["Contrato de locação","Comprovantes de pagamento","Notificações recebidas","Fotos do imóvel, se for sobre reparos"]}]}
+const MODALIDADES = [
+  {id:"musc", nome:"Musculação", foto:"imagens/barra.jpg", nivel:2, texto:"Treino de força com acompanhamento e planilha montada para o seu objetivo."},
+  {id:"func", nome:"Funcional", foto:"imagens/cordas.jpg", nivel:2, texto:"Movimentos do dia a dia, condicionamento e coordenação em aulas dinâmicas."},
+  {id:"cross", nome:"Cross Training", foto:"imagens/levantamento.jpg", nivel:3, texto:"Alta intensidade com levantamento, ginástica e cardio. Escalável para todos."},
+  {id:"forca", nome:"Força Feminina", foto:"imagens/costas.jpg", nivel:2, texto:"Turmas focadas em técnica de levantamento, com coaches especialistas."}
+];
+
+/* Grade: dia (1=seg ... 6=sáb), hora, modalidade, coach, intensidade 1 a 3 */
+const GRADE = [
+  [1,"06:00","cross","Rafa",3],[1,"07:00","func","Bia",2],[1,"12:15","func","Bia",2],[1,"18:00","cross","Rafa",3],[1,"19:00","forca","Lu",2],[1,"20:00","musc","Davi",1],
+  [2,"06:00","func","Bia",2],[2,"07:00","cross","Rafa",3],[2,"12:15","musc","Davi",1],[2,"18:00","forca","Lu",2],[2,"19:00","cross","Theo",3],[2,"20:00","func","Bia",2],
+  [3,"06:00","cross","Theo",3],[3,"07:00","forca","Lu",2],[3,"12:15","func","Bia",2],[3,"18:00","cross","Rafa",3],[3,"19:00","func","Bia",2],[3,"20:00","musc","Davi",1],
+  [4,"06:00","func","Bia",2],[4,"07:00","cross","Rafa",3],[4,"12:15","forca","Lu",2],[4,"18:00","musc","Davi",1],[4,"19:00","cross","Theo",3],[4,"20:00","forca","Lu",2],
+  [5,"06:00","cross","Rafa",3],[5,"07:00","func","Bia",2],[5,"12:15","cross","Theo",3],[5,"18:00","func","Bia",2],[5,"19:00","forca","Lu",2],
+  [6,"08:00","cross","Rafa",3],[6,"09:00","func","Bia",2],[6,"10:00","forca","Lu",2],[6,"11:00","cross","Theo",3]
+];
+
+const PLANOS = [
+  {nome:"Base", sub:"Para quem treina por conta própria", mensal:129, itens:["Musculação livre","Avaliação inicial","App com treinos","Horário livre"]},
+  {nome:"Forja", sub:"O mais escolhido", mensal:189, top:true, itens:["Tudo do Base","Aulas ilimitadas","Reavaliação a cada 3 meses","Acesso a todas as modalidades"]},
+  {nome:"Coach", sub:"Acompanhamento individual", mensal:349, itens:["Tudo do Forja","2 sessões semanais com coach","Planilha personalizada","Contato direto com o coach"]}
 ];
 
 const FAQ = [
-  ["Quanto custa a primeira consulta?","O valor da consulta é informado no agendamento. Honorários do caso são combinados por escrito, depois da análise, antes de qualquer serviço começar."],
-  ["Vocês atendem online?","Sim. Fazemos consultas por videochamada e acompanhamos processos de todo o Brasil pelo sistema eletrônico dos tribunais."],
-  ["Minhas informações ficam em sigilo?","Sempre. O sigilo profissional é dever do advogado, e seus dados são tratados conforme a LGPD."],
-  ["Quanto tempo demora um processo?","Depende da área e do tribunal. Na consulta explicamos a estimativa para o seu caso e as alternativas mais rápidas, como acordos."],
-  ["Preciso levar todos os documentos?","Não precisa ter tudo para a primeira conversa. Use o guia acima para saber o que separar; o que faltar, orientamos como conseguir."]
+  ["Nunca treinei. Posso começar?","Pode, e é para você também. Todas as aulas são escaláveis e o coach adapta cargas e movimentos para o seu nível."],
+  ["Preciso marcar horário?","Para as aulas, sim, para garantir sua vaga. A musculação é livre dentro do horário de funcionamento."],
+  ["Tem fidelidade?","O plano mensal não tem fidelidade. O anual oferece desconto em troca do compromisso de 12 meses."],
+  ["O que levar na aula experimental?","Roupa confortável, tênis, garrafa de água e toalha. O resto a gente tem."]
 ];
 /* ================= fim da configuração ================= */
 
-const $ = s => document.querySelector(s);
-const esc = s => String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const wa = t => `https://wa.me/${ESCRITORIO.whatsapp}?text=${encodeURIComponent(t)}`;
-const abrirLink = url => { const a=document.createElement("a"); a.href=url; a.target="_blank"; a.rel="noopener"; document.body.appendChild(a); a.click(); a.remove(); };
-const ICON = {
-  pasta:'<rect x="3" y="7" width="18" height="13" rx="1"/><path d="M9 7V5a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2M3 12h18"/>',
-  casa:'<path d="M4 11l8-6 8 6v9H4Z"/><path d="M10 20v-5h4v5"/>',
-  escudo:'<path d="M12 3l8 3v6c0 4.5-3.4 8-8 9-4.6-1-8-4.5-8-9V6Z"/>',
-  sacola:'<path d="M5 8h14l-1.2 12H6.2Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/>',
-  predio:'<rect x="5" y="3" width="14" height="18"/><path d="M9 7h2M13 7h2M9 11h2M13 11h2M9 15h2M13 15h2"/>',
-  chave:'<circle cx="8" cy="15" r="4"/><path d="M11 12l9-9M17 6l3 3M15 8l2 2"/>'
-};
-const ico = (k,c="#c27c52",s=34) => `<svg width="${s}" height="${s}" viewBox="0 0 24 24" fill="none" stroke="${c}" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICON[k]}</svg>`;
-const seta = '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const wa=t=>`https://wa.me/${ACADEMIA.whatsapp}?text=${encodeURIComponent(t)}`;
+const abrirLink=url=>{const a=document.createElement("a");a.href=url;a.target="_blank";a.rel="noopener";document.body.appendChild(a);a.click();a.remove();};
+const DIAS=["Dom","Seg","Ter","Qua","Qui","Sex","Sáb"];
+const DIAS_LONGO=["Domingo","Segunda","Terça","Quarta","Quinta","Sexta","Sábado"];
+const modNome=id=>(MODALIDADES.find(m=>m.id===id)||{}).nome||id;
+const agora=new Date(), hojeIdx=agora.getDay();
+const minAgora=agora.getHours()*60+agora.getMinutes();
+const toMin=h=>{const[a,b]=h.split(":");return +a*60+ +b};
 
-/* áreas */
-$("#areas-g").innerHTML = AREAS.map((a,i)=>`
-  <article class="area">
-    <span class="num">${String(i+1).padStart(2,"0")}</span>
-    ${ico(a.icone)}
-    <h3>${esc(a.nome)}</h3>
-    <p>${esc(a.desc)}</p>
-    <a href="#guia" data-area="${esc(a.id)}"><span>Preparar consulta</span>${seta}</a>
+/* faixa */
+const fr=[...MODALIDADES.map(m=>m.nome),"Comunidade","Método"];
+$("#trilho").innerHTML=[...fr,...fr].map(f=>`<span>${esc(f)}</span>`).join("");
+
+/* modalidades */
+$("#mods").innerHTML=MODALIDADES.map((m,i)=>`
+  <article class="mod reveal d${i%4}" tabindex="0">
+    <img src="${esc(m.foto)}" alt="${esc(m.nome)}" loading="lazy">
+    <div class="c"><span class="n">0${i+1}</span><h3>${esc(m.nome)}</h3><p>${esc(m.texto)}</p>
+      <div class="nivel" aria-label="Intensidade ${m.nivel} de 3">${[1,2,3].map(n=>`<i class="${n<=m.nivel?"on":""}"></i>`).join("")}</div></div>
   </article>`).join("");
 
-/* guia */
-let area=null, caso=null, marcados=new Set();
-function marcarPasso(n){ document.querySelectorAll("#passos-g li").forEach((li,i)=>li.classList.toggle("on",i<=n)); }
-function render(){
-  const p=$("#painel");
-  if(!area){
-    marcarPasso(0);
-    p.innerHTML=`<div class="anim"><h3>Qual é a área do seu caso?</h3><p class="sub">Se não tiver certeza, escolha a mais próxima.</p>
-      <div class="opc">${AREAS.map(a=>`<button type="button" data-a="${esc(a.id)}">${ico(a.icone,"#c27c52",24)}${esc(a.nome)}</button>`).join("")}</div></div>`;
-  } else if(caso===null){
-    marcarPasso(1);
-    p.innerHTML=`<div class="anim"><span class="tag">${esc(area.nome)}</span><h3 style="margin-top:12px">O que está acontecendo?</h3><p class="sub">Escolha a situação mais parecida com a sua.</p>
-      <div class="opc lista">${area.casos.map((c,i)=>`<button type="button" data-c="${i}">${seta}${esc(c.t)}</button>`).join("")}</div></div>
-      <div class="acoes" style="margin-top:20px"><button class="voltar" type="button" data-voltar>← Trocar de área</button></div>`;
-  } else {
-    marcarPasso(2);
-    const c=area.casos[caso], total=c.d.length, feitos=c.d.filter((_,i)=>marcados.has(i)).length;
-    p.innerHTML=`<div class="anim">
-      <div class="res-topo"><span class="tag">${esc(area.nome)}</span></div>
-      <h3>${esc(c.t)}</h3>
-      <div class="analisa"><b>O advogado vai analisar:</b> ${esc(c.a)}</div>
-      <div class="docs-cab">Documentos para separar <span>${feitos} de ${total}</span></div>
-      <div class="barra"><i style="width:${feitos/total*100}%"></i></div>
-      <ul class="docs">${c.d.map((d,i)=>`<li><label><input type="checkbox" data-d="${i}" ${marcados.has(i)?"checked":""}><span>${esc(d)}</span></label></li>`).join("")}</ul>
-      </div>
-      <div class="acoes"><button class="btn" type="button" data-enviar>Enviar resumo pelo WhatsApp ${seta}</button><button class="voltar" type="button" data-voltar>← Voltar</button></div>
-      <p class="aviso">Este guia é informativo e não substitui a análise de um advogado.</p>`;
-  }
+/* grade */
+let dia = hojeIdx>=1&&hojeIdx<=6 ? hojeIdx : 1;
+let filtroMod="todas";
+function proximaDoDia(d){ if(d!==hojeIdx) return null; return GRADE.filter(g=>g[0]===d).find(g=>toMin(g[1])>minAgora)||null; }
+function renderDias(){
+  $("#dias").innerHTML=[1,2,3,4,5,6].map(d=>`<button type="button" data-d="${d}" aria-pressed="${d===dia}">${d===hojeIdx?'<span class="hj">HOJE</span>':""}${DIAS[d]}<b>${GRADE.filter(g=>g[0]===d).length}</b></button>`).join("");
 }
-$("#painel").addEventListener("click",e=>{
-  const ba=e.target.closest("[data-a]"), bc=e.target.closest("[data-c]");
-  if(ba){ area=AREAS.find(a=>a.id===ba.dataset.a); caso=null; marcados.clear(); render(); return; }
-  if(bc){ caso=+bc.dataset.c; marcados.clear(); render(); return; }
-  if(e.target.closest("[data-voltar]")){ if(caso!==null){caso=null;} else {area=null;} marcados.clear(); render(); return; }
-  if(e.target.closest("[data-enviar]")){
-    const c=area.casos[caso];
-    const docs=c.d.map((d,i)=>`${marcados.has(i)?"✓":"•"} ${d}`).join("\n");
-    abrirLink(wa(`Olá! Gostaria de agendar uma consulta.\n\nÁrea: ${area.nome}\nSituação: ${c.t}\n\nDocumentos (✓ = já tenho):\n${docs}`));
+function renderFiltro(){
+  $("#filtro").innerHTML=[["todas","Todas"],...MODALIDADES.map(m=>[m.id,m.nome])].map(([id,n])=>`<button type="button" data-m="${id}" aria-pressed="${id===filtroMod}">${esc(n)}</button>`).join("");
+}
+function renderAulas(){
+  const prox=proximaDoDia(dia);
+  const lista=GRADE.filter(g=>g[0]===dia&&(filtroMod==="todas"||g[2]===filtroMod));
+  $("#aulas").innerHTML=lista.length?lista.map((g,i)=>{
+    const passou=dia===hojeIdx&&toMin(g[1])<=minAgora, eProx=prox===g;
+    return `<div class="aula ${eProx?"prox":""} ${passou?"passou":""}" style="animation-delay:${i*.04}s">
+      <span class="hora">${g[1]}</span>
+      <span class="nome">${esc(modNome(g[2]))}${eProx?'<span class="badge-prox">PRÓXIMA</span>':""}<small>${g[4]===3?"Alta intensidade":g[4]===2?"Moderada":"Iniciantes bem-vindos"}</small></span>
+      <span class="coach">Coach ${esc(g[3])}</span>
+      <span class="int" aria-label="Intensidade ${g[4]} de 3">${[1,2,3].map(n=>`<i class="${n<=g[4]?"on":""}"></i>`).join("")}</span>
+      <a href="${wa(`Olá! Quero reservar a aula de ${modNome(g[2])} de ${DIAS_LONGO[g[0]].toLowerCase()} às ${g[1]} com o coach ${g[3]}.`)}" target="_blank" rel="noopener">Reservar</a>
+    </div>`}).join(""):`<div class="vazio">Sem aulas dessa modalidade neste dia. Experimente outro dia.</div>`;
+}
+$("#dias").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;dia=+b.dataset.d;renderDias();renderAulas();});
+$("#filtro").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;filtroMod=b.dataset.m;renderFiltro();renderAulas();});
+
+/* ao vivo no hero */
+(function(){
+  let alvo=null, quando="";
+  for(let k=0;k<7&&!alvo;k++){
+    const d=(hojeIdx+k)%7, lista=GRADE.filter(g=>g[0]===d);
+    const g=k===0?lista.find(x=>toMin(x[1])>minAgora):lista[0];
+    if(g){alvo=g;quando=k===0?"hoje":k===1?"amanhã":DIAS_LONGO[d].toLowerCase();}
   }
-});
-$("#painel").addEventListener("change",e=>{
-  const cb=e.target.closest("[data-d]"); if(!cb) return;
-  const i=+cb.dataset.d; cb.checked?marcados.add(i):marcados.delete(i);
-  const c=area.casos[caso], feitos=marcados.size;
-  $("#painel .docs-cab span").textContent=`${feitos} de ${c.d.length}`;
-  $("#painel .barra i").style.width=`${feitos/c.d.length*100}%`;
-});
-$("#areas-g").addEventListener("click",e=>{ const l=e.target.closest("[data-area]"); if(!l) return; area=AREAS.find(a=>a.id===l.dataset.area); caso=null; marcados.clear(); render(); });
+  if(alvo){ $("#av-texto").textContent=`${modNome(alvo[2])} · ${quando}, ${alvo[1]}`; }
+})();
 
-/* FAQ */
-$("#faq").innerHTML = FAQ.map((f,i)=>`<details ${i===0?"open":""}><summary>${esc(f[0])}</summary><p>${esc(f[1])}</p></details>`).join("");
+/* planos */
+let periodo="mensal";
+const brl=n=>n.toLocaleString("pt-BR",{minimumFractionDigits:0,maximumFractionDigits:0});
+function renderPlanos(){
+  $("#planos-g").innerHTML=PLANOS.map(p=>{
+    const mes=periodo==="anual"?Math.round(p.mensal*.8):p.mensal;
+    const eco=periodo==="anual"?`Economia de R$ ${brl((p.mensal-mes)*12)} por ano`:"";
+    return `<div class="plano ${p.top?"top":""}">${p.top?'<span class="fita">Mais escolhido</span>':""}
+      <h3>${esc(p.nome)}</h3><p class="sub">${esc(p.sub)}</p>
+      <div class="preco"><small>R$</small><b>${brl(mes)}</b><span>/mês${periodo==="anual"?" no plano anual":""}</span></div>
+      <div class="economia">${eco}</div>
+      <ul>${p.itens.map(i=>`<li>${esc(i)}</li>`).join("")}</ul>
+      <a class="btn" href="${wa(`Olá! Tenho interesse no plano ${p.nome} (${periodo}).`)}" target="_blank" rel="noopener">Quero o ${esc(p.nome)}</a></div>`}).join("");
+}
+$("#toggle").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;periodo=b.dataset.p;$("#toggle").querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",String(x===b)));renderPlanos();});
 
-/* contato */
-$("#f-area").innerHTML = ["Ainda não sei",...AREAS.map(a=>a.nome)].map(n=>`<option>${esc(n)}</option>`).join("");
+/* aula experimental */
+$("#f-mod").innerHTML=MODALIDADES.map(m=>`<option>${esc(m.nome)}</option>`).join("");
+$("#f-dia").innerHTML=[1,2,3,4,5,6].map(d=>`<option>${DIAS_LONGO[d]}</option>`).join("");
 const tel=$("#f-tel");
 tel.addEventListener("input",()=>{let d=tel.value.replace(/\D/g,"").slice(0,11);tel.value=d.length>6?`(${d.slice(0,2)}) ${d.slice(2,d.length-4)}-${d.slice(-4)}`:d.length>2?`(${d.slice(0,2)}) ${d.slice(2)}`:d;});
 $("#form").addEventListener("submit",e=>{
   e.preventDefault();
-  const nome=$("#f-nome").value.trim(), fone=tel.value.replace(/\D/g,""), lgpd=$("#f-lgpd").checked;
+  const nome=$("#f-nome").value.trim(), fone=tel.value.replace(/\D/g,"");
   $("#e-nome").textContent=nome.length<2?"Informe seu nome.":"";
   $("#e-tel").textContent=fone.length<10?"Informe um WhatsApp com DDD.":"";
-  $("#e-lgpd").textContent=lgpd?"":"Marque a autorização para enviarmos o retorno.";
-  if(nome.length<2||fone.length<10||!lgpd) return;
-  const resumo=$("#f-msg").value.trim();
-  const link=wa(`Olá! Meu nome é ${nome} e gostaria de agendar uma consulta.\nÁrea: ${$("#f-area").value}\nWhatsApp: ${tel.value}`+(resumo?`\nResumo: ${resumo}`:""));
-  const ok=$("#ok"); ok.style.display="block"; ok.innerHTML=`Obrigado, ${esc(nome)}. <a href="${link}" target="_blank" rel="noopener">Toque aqui se o WhatsApp não abrir sozinho</a>.`;
+  if(nome.length<2||fone.length<10) return;
+  const link=wa(`Olá! Sou ${nome} e quero agendar minha aula experimental.\nModalidade: ${$("#f-mod").value}\nDia: ${$("#f-dia").value}\nWhatsApp: ${tel.value}`);
+  const ok=$("#ok"); ok.style.display="block"; ok.innerHTML=`Fechado, ${esc(nome)}! <a href="${link}" target="_blank" rel="noopener">Toque aqui se o WhatsApp não abrir</a>.`;
   abrirLink(link);
 });
 
-/* textos */
-$("#i-end").textContent=ESCRITORIO.endereco; $("#i-hor").textContent=ESCRITORIO.horario;
-$("#wa").href=wa("Olá! Vim pelo site e gostaria de falar com um advogado.");
-$("#ano").textContent=new Date().getFullYear();
+/* FAQ e rodapé */
+$("#faq").innerHTML=FAQ.map((f,i)=>`<details ${i===0?"open":""}><summary>${esc(f[0])}</summary><p>${esc(f[1])}</p></details>`).join("");
+$("#horarios").innerHTML=ACADEMIA.horarios.map(h=>`<li>${esc(h)}</li>`).join("");
+$("#i-end").textContent=ACADEMIA.endereco; $("#i-ig").textContent=ACADEMIA.instagram;
+$("#wa").href=wa("Olá! Vim pelo site da Forja e quero saber mais.");
+$("#ano").textContent=agora.getFullYear();
 
-/* rolagem e animações */
+/* animações */
 const topo=$("#topo");
-addEventListener("scroll",()=>topo.classList.toggle("solid",scrollY>40),{passive:true});
-const obs=new IntersectionObserver(es=>es.forEach(en=>{ if(en.isIntersecting){ en.target.classList.add("on"); obs.unobserve(en.target); } }),{threshold:.12});
+addEventListener("scroll",()=>topo.classList.toggle("solid",scrollY>30),{passive:true});
+const reduz=matchMedia("(prefers-reduced-motion: reduce)").matches;
+const valores={aulas:GRADE.length,mods:MODALIDADES.length};
+function conta(el){const alvo=valores[el.dataset.conta]||0;if(reduz){el.textContent=alvo;return;}const t0=performance.now();const f=t=>{const k=Math.min(1,(t-t0)/1300);el.textContent=Math.round(alvo*(1-Math.pow(1-k,3)));if(k<1)requestAnimationFrame(f)};requestAnimationFrame(f);}
+const obs=new IntersectionObserver(es=>es.forEach(en=>{if(!en.isIntersecting)return;en.target.classList.add("on");en.target.querySelectorAll("[data-conta]").forEach(conta);obs.unobserve(en.target);}),{threshold:.15});
 document.querySelectorAll(".reveal,.hero").forEach(el=>obs.observe(el));
-render();
+
+renderDias(); renderFiltro(); renderAulas(); renderPlanos();
 }
 </script>
 <style id="i18n-sw-css">.i18n-sw{position:fixed;left:16px;bottom:16px;z-index:60;display:flex;gap:2px;padding:4px;border-radius:999px;background:rgba(20,20,20,.78);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);box-shadow:0 8px 24px rgba(0,0,0,.25);font:600 12px/1 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;letter-spacing:.06em}.i18n-sw a{color:#e9e6e1;text-decoration:none;padding:8px 10px;border-radius:999px;min-width:36px;text-align:center}.i18n-sw a:hover{background:rgba(255,255,255,.12)}.i18n-sw a[aria-current=true]{background:#fff;color:#111}.i18n-sw a:focus-visible{outline:2px solid #fff;outline-offset:2px}</style><nav class="i18n-sw" aria-label="Idioma"><a href="./" hreflang="pt" lang="pt" aria-current="true">PT</a><a href="en/" hreflang="en" lang="en" aria-current="false">EN</a><a href="es/" hreflang="es" lang="es" aria-current="false">ES</a></nav>
