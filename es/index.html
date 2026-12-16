@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Valença &amp; Ribeiro Abogados</title>
+<meta name="claude:search" content="Site de um escritório de advocacia fictício, feito como projeto conceito de portfólio. Mostra áreas de atuação, um guia interativo da primeira consulta que indica os documentos a levar e monta um resumo para o WhatsApp, etapas do atendimento, dúvidas e contato. Visual sóbrio em azul-petróleo, marfim e cobre com tipografia clássica.">
+<meta name="description" content="Valença & Ribeiro Abogados: atención jurídica clara y cercana. Usa la guía de la primera consulta y habla con el despacho por WhatsApp.">
+<meta name="theme-color" content="#12303a">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;0,6..96,600;0,6..96,700;1,6..96,500&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--petro:#12303a;--petro-2:#1a3f4c;--ivory:light-dark(#f4efe6,#0e1a1f);--card:light-dark(#fffcf7,#152530);--ink:light-dark(#14232a,#ece6da);--soft:light-dark(#5b676b,#aab4b5);--cobre:#c27c52;--cobre-d:#9e5c36;--line:light-dark(#e2d9ca,#24404b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px;overflow-x:clip}
+body{margin:0;background:var(--ivory);color:var(--ink);font:16px/1.65 "Work Sans",system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:"Bodoni Moda",Georgia,serif;font-weight:600;line-height:1.05;margin:0;letter-spacing:-.01em}
+h2{font-size:clamp(38px,5.2vw,62px)}h1 em,h2 em{font-style:italic;font-weight:500;color:var(--cobre)}
+img{max-width:100%;display:block}
+.wrap{max-width:1240px;margin:0 auto;padding:0 22px}
+section{padding:110px 0}
+.lead{color:var(--soft);font-size:18px;max-width:56ch}
+.kicker{display:flex;align-items:center;gap:12px;font-size:14px;font-weight:600;color:var(--cobre-d);margin-bottom:18px}
+.kicker::before{content:"";width:34px;height:1px;background:currentColor}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 28px;border-radius:4px;background:var(--cobre);color:#fff;font:600 16px "Work Sans",sans-serif;text-decoration:none;border:0;cursor:pointer;transition:transform .25s,background .25s,box-shadow .25s}
+.btn:hover{background:var(--cobre-d);transform:translateY(-2px);box-shadow:0 14px 30px #c27c5240}
+.btn.line{background:transparent;color:inherit;box-shadow:inset 0 0 0 1px currentColor}.btn.line:hover{background:#ffffff14}
+.btn.petro{background:var(--petro);color:#f4efe6}.btn.petro:hover{background:var(--petro-2)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--cobre);outline-offset:3px}
+.reveal{opacity:0;transform:translateY(30px);transition:opacity 1s cubic-bezier(.2,.7,.2,1),transform 1s cubic-bezier(.2,.7,.2,1)}.reveal.on{opacity:1;transform:none}
+.d1{transition-delay:.12s}.d2{transition-delay:.24s}.d3{transition-delay:.36s}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<!-- ============ Cabeçalho ============ -->
+<style>
+header{position:fixed;top:0;left:0;right:0;z-index:40;color:#f4efe6;transition:background .35s,box-shadow .35s}
+header.solid{background:color-mix(in srgb,var(--petro) 95%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);box-shadow:0 10px 30px #0003}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:82px;gap:16px}
+.logo{display:flex;align-items:center;gap:14px;color:inherit;text-decoration:none}
+.logo .mono{width:44px;height:44px;border:1px solid var(--cobre);display:grid;place-items:center;font:italic 600 18px "Bodoni Moda",serif;color:var(--cobre)}
+.logo b{display:block;font:600 19px "Bodoni Moda",serif;letter-spacing:.01em}
+.logo small{display:block;font-size:11px;letter-spacing:.2em;color:#b9c3c4;margin-top:-2px}
+header nav{display:flex;gap:30px}
+header nav a{color:#dfe5e4;text-decoration:none;font-weight:500;font-size:15px;position:relative}
+header nav a::after{content:"";position:absolute;left:0;right:0;bottom:-5px;height:1px;background:var(--cobre);transform:scaleX(0);transition:transform .3s;transform-origin:left}
+header nav a:hover::after{transform:scaleX(1)}
+header .btn{min-height:46px;padding:0 20px;font-size:15px}
+@media(max-width:940px){header nav{display:none}}
+@media(max-width:420px){.logo small{display:none}header .btn{padding:0 14px;font-size:14px}}
+</style>
+<header id="topo">
+  <div class="wrap">
+    <a class="logo" href="#inicio" aria-label="Valença y Ribeiro, inicio"><span class="mono">V&amp;R</span><span><b>Valença &amp; Ribeiro</b><small>ABOGADOS</small></span></a>
+    <nav aria-label="Secciones">
+      <a href="#areas">Áreas</a>
+      <a href="#guia">Primera consulta</a>
+      <a href="#como">Cómo trabajamos</a>
+      <a href="#escritorio">El despacho</a>
+      <a href="#duvidas">Preguntas</a>
+    </nav>
+    <a class="btn" href="#contato">Hablar con un abogado</a>
+  </div>
+</header>
+
+<!-- ============ Hero ============ -->
+<style>
+.hero{position:relative;min-height:100vh;min-height:100svh;display:grid;align-items:end;color:#f4efe6;overflow:hidden;padding:0}
+.hero .bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.12);transition:transform 2.4s cubic-bezier(.2,.7,.2,1)}
+.hero.on .bg{transform:scale(1.02)}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#0b1d24cc 0%,#0b1d2499 40%,#0b1d24f2 100%),linear-gradient(90deg,#0b1d24e6 0%,transparent 70%);z-index:1}
+.hero .wrap{position:relative;z-index:2;padding-top:150px;padding-bottom:70px;width:100%}
+.hero h1{font-size:clamp(52px,8vw,112px);font-weight:500;max-width:12ch}
+.hero p{font-size:19px;color:#cfd6d5;max-width:50ch;margin:26px 0 36px}
+.ctas{display:flex;flex-wrap:wrap;gap:14px}
+.faixa-areas{margin-top:70px;padding-top:26px;border-top:1px solid #ffffff2a;display:flex;flex-wrap:wrap;gap:12px 34px;color:#b9c3c4;font-size:14px;letter-spacing:.04em}
+.faixa-areas span{display:flex;align-items:center;gap:10px}
+.faixa-areas span::before{content:"";width:6px;height:6px;transform:rotate(45deg);background:var(--cobre)}
+</style>
+<section class="hero" id="inicio">
+  <img class="bg" src="../imagens/biblioteca.jpg" alt="" aria-hidden="true">
+  <div class="wrap">
+    <h1 class="reveal">Tu derecho, defendido con <em>estrategia.</em></h1>
+    <p class="reveal d1">Atención jurídica clara y cercana, del primer contacto a la solución. Entiendes cada etapa de tu caso y sabes exactamente qué esperar.</p>
+    <div class="ctas reveal d2">
+      <a class="btn" href="#contato">Agendar consulta</a>
+      <a class="btn line" href="#guia">Preparar mi consulta</a>
+    </div>
+    <div class="faixa-areas reveal d3"><span>Laboral</span><span>Familia</span><span>Previsional</span><span>Consumidor</span><span>Empresarial</span><span>Inmobiliario</span></div>
+  </div>
+</section>
+
+<!-- ============ Áreas ============ -->
+<style>
+.cab{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:50px}
+.areas-g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--line);border-left:1px solid var(--line)}
+.area{position:relative;padding:38px 34px 34px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--card);overflow:hidden;transition:color .45s}
+.area::before{content:"";position:absolute;inset:0;background:var(--petro);transform:translateY(101%);transition:transform .55s cubic-bezier(.2,.7,.2,1);z-index:0}
+.area:hover::before,.area:focus-within::before{transform:none}
+.area:hover,.area:focus-within{color:#f4efe6}
+.area>*{position:relative;z-index:1}
+.area .num{font:italic 500 15px "Bodoni Moda",serif;color:var(--cobre)}
+.area svg{display:block;margin:26px 0 20px}
+.area h3{font-size:30px;margin-bottom:10px}
+.area p{margin:0;color:var(--soft);font-size:15.5px;transition:color .45s}
+.area:hover p,.area:focus-within p{color:#c7cfce}
+.area a{display:inline-flex;gap:8px;align-items:center;margin-top:20px;color:inherit;font-weight:600;text-decoration:none;font-size:15px}
+.area a span{border-bottom:1px solid var(--cobre)}
+@media(max-width:980px){.areas-g{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:620px){.areas-g{grid-template-columns:1fr}}
+</style>
+<section id="areas">
+  <div class="wrap">
+    <div class="cab">
+      <div class="reveal"><div class="kicker">Áreas de práctica</div><h2>Dónde podemos <em>ayudar</em></h2></div>
+      <p class="lead reveal d1" style="max-width:44ch">Cada área tiene un abogado responsable que acompaña tu caso de principio a fin.</p>
+    </div>
+    <div class="areas-g reveal" id="areas-g"></div>
+  </div>
+</section>
+
+<!-- ============ Guia da primeira consulta ============ -->
+<style>
+.guia{background:var(--petro);color:#f4efe6;position:relative;overflow:hidden}
+.guia::after{content:"§";position:absolute;right:-40px;top:-120px;font:italic 500 560px/1 "Bodoni Moda",serif;color:#ffffff07;pointer-events:none}
+.guia .wrap{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:64px;align-items:start}
+.guia .lead{color:#c3cccc}
+.passos-g{list-style:none;padding:0;margin:34px 0 0;display:grid;gap:14px}
+.passos-g li{display:flex;gap:14px;align-items:center;color:#9fabac;font-weight:500;transition:color .3s}
+.passos-g li i{width:34px;height:34px;border-radius:50%;border:1px solid #ffffff33;display:grid;place-items:center;font-style:normal;font-size:14px;transition:all .3s}
+.passos-g li.on{color:#f4efe6}.passos-g li.on i{background:var(--cobre);border-color:var(--cobre);color:#fff}
+.painel{background:var(--card);color:var(--ink);border-radius:6px;padding:38px;box-shadow:0 40px 80px #0006;min-height:520px;display:flex;flex-direction:column}
+.painel h3{font-size:clamp(26px,2.8vw,34px);margin-bottom:6px}
+.painel .sub{color:var(--soft);margin:0 0 24px}
+.opc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.opc.lista{grid-template-columns:1fr}
+.opc button{display:flex;align-items:center;gap:12px;min-height:60px;padding:12px 16px;border:1px solid var(--line);background:var(--ivory);color:var(--ink);font:500 15.5px "Work Sans",sans-serif;text-align:left;cursor:pointer;border-radius:4px;transition:border-color .25s,transform .25s,background .25s}
+.opc button:hover{border-color:var(--cobre);transform:translateY(-2px)}
+.opc button svg{flex:none}
+.anim{animation:entra .5s both}
+@keyframes entra{from{opacity:0;transform:translateY(16px)}}
+.res-topo{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+.tag{font-size:12.5px;font-weight:600;padding:5px 10px;border-radius:999px;background:var(--ivory);border:1px solid var(--line);color:var(--cobre-d)}
+.analisa{background:var(--ivory);border-left:3px solid var(--cobre);padding:14px 18px;margin:16px 0 22px;font-size:15px}
+.docs-cab{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;font-weight:600}
+.docs-cab span{font-size:14px;color:var(--soft);font-weight:500}
+.barra{height:4px;background:var(--line);margin-bottom:14px}.barra i{display:block;height:100%;background:var(--cobre);transition:width .4s}
+.docs{list-style:none;padding:0;margin:0 0 22px;display:grid;gap:4px}
+.docs label{display:flex;align-items:flex-start;gap:12px;padding:10px 4px;cursor:pointer;border-bottom:1px solid var(--line);font-size:15px}
+.docs input{width:20px;height:20px;margin-top:2px;accent-color:var(--cobre);flex:none}
+.docs input:checked+span{color:var(--soft);text-decoration:line-through}
+.acoes{display:flex;flex-wrap:wrap;gap:10px;margin-top:auto}
+.voltar{background:none;border:0;color:var(--soft);font:600 14px "Work Sans",sans-serif;cursor:pointer;min-height:44px;padding:0 6px}
+.aviso{font-size:12.5px;color:var(--soft);margin:16px 0 0}
+@media(max-width:960px){.guia .wrap{grid-template-columns:1fr;gap:36px}.passos-g{display:none}}
+@media(max-width:520px){.painel{padding:24px}.opc{grid-template-columns:1fr}}
+</style>
+<section class="guia" id="guia">
+  <div class="wrap">
+    <div class="reveal">
+      <div class="kicker" style="color:var(--cobre)">Guía de la primera consulta</div>
+      <h2 style="color:#f4efe6">Llega a la consulta <em>preparado</em></h2>
+      <p class="lead" style="margin-top:20px">En tres pasos, mira qué analizará el abogado en tu caso y qué documentos reunir. Al final, envía el resumen al despacho.</p>
+      <ol class="passos-g" id="passos-g">
+        <li><i>1</i>Elige el área</li>
+        <li><i>2</i>Cuenta la situación</li>
+        <li><i>3</i>Reúne los documentos</li>
+      </ol>
+    </div>
+    <div class="painel reveal d1" id="painel" aria-live="polite"></div>
+  </div>
+</section>
+
+<!-- ============ Como trabalhamos ============ -->
+<style>
+.etapas{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;counter-reset:e}
+.et{padding:0 28px 0 0;position:relative}
+.et .n{font:italic 500 64px/1 "Bodoni Moda",serif;color:var(--cobre);display:block;margin-bottom:18px}
+.et h3{font-size:26px;margin-bottom:8px}
+.et p{margin:0;color:var(--soft);font-size:15.5px}
+.et::after{content:"";position:absolute;top:32px;left:84px;right:20px;height:1px;background:var(--line)}
+.et:last-child::after{display:none}
+@media(max-width:900px){.etapas{grid-template-columns:1fr 1fr;row-gap:40px}.et::after{display:none}}
+@media(max-width:520px){.etapas{grid-template-columns:1fr}}
+</style>
+<section id="como">
+  <div class="wrap">
+    <div class="cab reveal"><div><div class="kicker">Cómo trabajamos</div><h2>Transparencia en <em>cada etapa</em></h2></div><img src="../imagens/assinatura.jpg" alt="Abogado firmando un documento" loading="lazy" style="width:min(380px,100%);aspect-ratio:16/9;object-fit:cover"></div>
+    <div class="etapas">
+      <div class="et reveal"><span class="n">01</span><h3>Escucha</h3><p>Entendemos tu situación con calma, en persona o por video.</p></div>
+      <div class="et reveal d1"><span class="n">02</span><h3>Análisis</h3><p>Estudiamos documentos y caminos posibles, con los riesgos explicados.</p></div>
+      <div class="et reveal d2"><span class="n">03</span><h3>Estrategia</h3><p>Recibes un plan claro, con plazos y honorarios por escrito.</p></div>
+      <div class="et reveal d3"><span class="n">04</span><h3>Seguimiento</h3><p>Actualizaciones con cada movimiento del proceso, sin que tengas que pedirlas.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ O escritório ============ -->
+<style>
+.escr{background:var(--card)}
+.escr .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:72px;align-items:center}
+.moldura{position:relative}
+.moldura .a{aspect-ratio:4/5;overflow:hidden}
+.moldura .a img{width:100%;height:100%;object-fit:cover}
+.moldura .b{position:absolute;right:-30px;bottom:-30px;width:46%;aspect-ratio:1;overflow:hidden;border:8px solid var(--card);box-shadow:0 30px 60px #0003}
+.moldura .b img{width:100%;height:100%;object-fit:cover}
+.moldura::before{content:"";position:absolute;left:-18px;top:-18px;width:60%;height:60%;border:1px solid var(--cobre);z-index:0}
+.moldura .a{position:relative;z-index:1}
+.valores{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:36px}
+.valores b{display:block;font:600 24px "Bodoni Moda",serif;margin-bottom:6px}
+.valores span{color:var(--soft);font-size:15px}
+.cit{font:italic 500 clamp(22px,2.4vw,28px)/1.35 "Bodoni Moda",serif;border-left:2px solid var(--cobre);padding-left:22px;margin:30px 0 0}
+@media(max-width:940px){.escr .wrap{grid-template-columns:1fr;gap:70px}.moldura{max-width:480px;margin-right:30px}}
+@media(max-width:480px){.valores{grid-template-columns:1fr}}
+</style>
+<section class="escr" id="escritorio">
+  <div class="wrap">
+    <div class="moldura reveal">
+      <div class="a"><img src="../imagens/reuniao.jpg" alt="Abogados reunidos con un cliente en una oficina" loading="lazy"></div>
+      <div class="b"><img src="../imagens/justica.jpg" alt="Estatua de la justicia sosteniendo la balanza" loading="lazy"></div>
+    </div>
+    <div class="reveal d1">
+      <div class="kicker">El despacho</div>
+      <h2>Derecho explicado en <em>lenguaje sencillo</em></h2>
+      <p class="lead" style="margin-top:22px">Creemos que nadie debe salir de una reunión con más dudas de las que traía. Por eso, cada orientación viene con el porqué, los riesgos y los próximos pasos.</p>
+      <div class="valores">
+        <div><b>Confidencialidad</b><span>Tu información tratada con absoluta confidencialidad.</span></div>
+        <div><b>Claridad</b><span>Honorarios y plazos acordados por escrito, antes de empezar.</span></div>
+        <div><b>Cercanía</b><span>Contacto directo con el abogado responsable de tu caso.</span></div>
+        <div><b>Alcance</b><span>Atención presencial y en línea, para todo Brasil.</span></div>
+      </div>
+      <p class="cit">“Una buena defensa empieza por entender a la persona detrás del proceso.”</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ Dúvidas ============ -->
+<style>
+.faq .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:70px}
+details{border-bottom:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:16px;align-items:center;min-height:74px;font:600 22px "Bodoni Moda",serif}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"";flex:none;width:14px;height:14px;border-right:1.5px solid var(--cobre);border-bottom:1.5px solid var(--cobre);transform:rotate(45deg) translate(-3px,-3px);transition:transform .3s}
+details[open] summary::after{transform:rotate(225deg)}
+details p{margin:0 0 24px;color:var(--soft);max-width:62ch}
+@media(max-width:860px){.faq .wrap{grid-template-columns:1fr;gap:20px}}
+</style>
+<section class="faq" id="duvidas">
+  <div class="wrap">
+    <div class="reveal"><div class="kicker">Preguntas</div><h2>Preguntas <em>frecuentes</em></h2></div>
+    <div class="reveal d1" id="faq"></div>
+  </div>
+</section>
+
+<!-- ============ Contato ============ -->
+<style>
+.contato{background:var(--petro);color:#f4efe6}
+.contato .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:70px;align-items:center}
+.contato .lead{color:#c3cccc}
+.info{list-style:none;padding:0;margin:32px 0 0;display:grid;gap:18px}
+.info li{display:flex;gap:16px;align-items:center;color:#dfe5e4}
+.info i{flex:none;width:46px;height:46px;border:1px solid #c27c5288;display:grid;place-items:center}
+form.ct{background:var(--card);color:var(--ink);border-radius:6px;padding:38px;display:grid;gap:18px;box-shadow:0 40px 80px #0005}
+form.ct label{display:grid;gap:7px;font-weight:600;font-size:14px}
+form.ct input,form.ct select,form.ct textarea{font:16px "Work Sans",sans-serif;padding:13px 15px;border-radius:4px;border:1px solid var(--line);background:var(--ivory);color:var(--ink);width:100%;min-height:52px}
+form.ct textarea{min-height:110px;resize:vertical}
+.r2{display:grid;grid-template-columns:1fr 1fr;gap:14px;align-items:start}
+.check{display:flex!important;grid-template-columns:none!important;gap:10px!important;align-items:flex-start;font-weight:400!important;font-size:13.5px!important;color:var(--soft)}
+.check input{width:18px!important;min-height:0!important;height:18px;margin-top:2px;accent-color:var(--cobre)}
+.err{color:#c0392b;font-size:13px;min-height:1em;font-weight:500;margin:0}
+.ok{display:none;background:#e6efef;color:#12303a;padding:14px;font-size:14px;border-radius:4px}
+.ok a{color:inherit;font-weight:700}
+@media(max-width:920px){.contato .wrap{grid-template-columns:1fr}}
+@media(max-width:480px){form.ct{padding:24px}.r2{grid-template-columns:1fr}}
+</style>
+<section class="contato" id="contato">
+  <div class="wrap">
+    <div class="reveal">
+      <div class="kicker" style="color:var(--cobre)">Contacto</div>
+      <h2 style="color:#f4efe6">Hablemos de <em>tu caso</em></h2>
+      <p class="lead" style="margin-top:20px">Cuéntanos brevemente qué pasó. Un abogado del área te responderá para agendar tu consulta.</p>
+      <ul class="info">
+        <li><i><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#c27c52" stroke-width="1.6" aria-hidden="true"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12Z"/><circle cx="12" cy="9" r="2.5"/></svg></i><span id="i-end"></span></li>
+        <li><i><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#c27c52" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></i><span id="i-hor"></span></li>
+        <li><i><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#c27c52" stroke-width="1.6" aria-hidden="true"><rect x="3" y="6" width="13" height="12" rx="2"/><path d="M16 10l5-3v10l-5-3"/></svg></i><span>Consultas presenciales o por videollamada</span></li>
+      </ul>
+    </div>
+    <form class="ct reveal d1" id="form" novalidate>
+      <div class="r2">
+        <label>Nombre<input id="f-nome" autocomplete="name" placeholder="Tu nombre completo"><span class="err" id="e-nome"></span></label>
+        <label>WhatsApp<input id="f-tel" inputmode="tel" autocomplete="tel" placeholder="(00) 00000-0000"><span class="err" id="e-tel"></span></label>
+      </div>
+      <label>Área<select id="f-area"></select></label>
+      <label>Resumen del caso<textarea id="f-msg" placeholder="Cuenta en pocas líneas qué pasó"></textarea></label>
+      <label class="check"><input type="checkbox" id="f-lgpd"><span>Autorizo el uso de estos datos solo para que el despacho me contacte, conforme a la ley brasileña de protección de datos (LGPD).</span></label>
+      <p class="err" id="e-lgpd"></p>
+      <button class="btn petro" type="submit" style="width:100%">Enviar por WhatsApp</button>
+      <div class="ok" id="ok" role="status"></div>
+    </form>
+  </div>
+</section>
+
+<!-- ============ Rodapé ============ -->
+<style>
+footer{background:#0b1d24;color:#94a2a4;padding:56px 0 30px;font-size:15px}
+footer .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px}
+footer h4{color:#f4efe6;font:600 14px "Work Sans",sans-serif;margin:0 0 12px;letter-spacing:.04em}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+footer a{color:#dfe5e4;text-decoration:none}footer a:hover{color:var(--cobre)}
+.cred{border-top:1px solid #ffffff14;margin-top:40px;padding-top:22px;font-size:13px;color:#6f7f82;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.wa{position:fixed;right:20px;bottom:20px;z-index:30;width:60px;height:60px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 12px 28px #0004;transition:transform .25s}
+.wa:hover{transform:scale(1.08)}
+@media(max-width:760px){footer .cols{grid-template-columns:1fr}}
+</style>
+<footer>
+  <div class="wrap">
+    <div class="cols">
+      <div><a class="logo" href="#inicio" style="color:#f4efe6"><span class="mono">V&amp;R</span><span><b>Valença &amp; Ribeiro</b><small>ABOGADOS</small></span></a><p style="margin:16px 0 0;max-width:40ch">Este sitio es informativo y sigue las reglas de publicidad de la abogacía de Brasil (Provimento 205/2021 de la OAB).</p></div>
+      <div><h4>Navega</h4><ul><li><a href="#areas">Áreas de práctica</a></li><li><a href="#guia">Guía de la primera consulta</a></li><li><a href="#escritorio">El despacho</a></li><li><a href="#contato">Contacto</a></li></ul></div>
+      <div><h4>Registro</h4><ul><li>Sociedad de abogados e inscripción en la OAB informadas en el sitio real</li></ul></div>
+    </div>
+    <div class="cred"><span>© <span id="ano"></span> Valença &amp; Ribeiro Abogados · Proyecto conceptual de portafolio</span><span>Fotos: Unsplash (Giammarco Boscaro, Vitaly Gariev, Scott Graham, Tingey Injury Law Firm)</span></div>
+  </div>
+</footer>
+<a class="wa" id="wa" href="#" target="_blank" rel="noopener" aria-label="Hablar por WhatsApp"><svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M12 2a10 10 0 0 0-8.7 15l-1.3 5 5.1-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .3-3.3-.7-2.8-1.2-4.6-4.1-4.7-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.2 1.4 2.5 1.5.3.2.5.1.7-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg></a>
+
+<script>
+{
+/* =========================================================
+   CONFIGURAÇÃO — edite só esta parte
+   ========================================================= */
+const ESCRITORIO = {
+  whatsapp: "5585900000000",               // DDI + DDD + número, só dígitos
+  endereco: "Av. Santos Dumont, 1500 · Oficina 1204",
+  horario: "Lun a vie, 8 h a 18 h"
+};
+
+/* Áreas, situações e documentos do guia */
+const AREAS = [
+  {id:"trab", nome:"Laboral", icone:"pasta", desc:"Despidos, horas extra, acoso y derechos del trabajador.",
+   casos:[
+    {t:"Me despidieron y quiero revisar mi liquidación", a:"Si la liquidación se pagó correctamente y a tiempo, y si hubo derechos impagos durante el contrato.", d:["Libreta de trabajo (física o digital)","Acta de terminación (TRCT)","Últimos recibos de sueldo","Extracto del FGTS (fondo de garantía)","Contrato de trabajo, si lo tienes"]},
+    {t:"Hacía horas extra que no me pagaban", a:"La jornada real cumplida, los registros de asistencia y lo que efectivamente se pagó.", d:["Recibos de sueldo del período","Registros de asistencia, si los tienes","Mensajes o correos con horarios","Nombres de compañeros que puedan confirmar"]},
+    {t:"Sufrí acoso o trato abusivo", a:"Los hechos, con quién y cuándo ocurrieron, y qué pruebas y testigos existen.", d:["Capturas de mensajes y correos","Relato por escrito con fechas","Nombres de testigos","Certificados médicos, si los hay"]}]},
+  {id:"fam", nome:"Familia", icone:"casa", desc:"Divorcio, custodia, pensión alimenticia y sucesiones.",
+   casos:[
+    {t:"Quiero divorciarme", a:"Si hay acuerdo entre las partes, hijos menores y bienes a dividir, para indicar el camino más simple.", d:["Acta de matrimonio","Documentos personales (RG y CPF)","Actas de nacimiento de los hijos","Documentos de los bienes (inmuebles, vehículos)"]},
+    {t:"Necesito pedir o revisar una pensión", a:"Las necesidades de quien recibe y la capacidad de quien paga.", d:["Acta de nacimiento del niño","Comprobantes de gastos (escuela, salud)","Comprobante de ingresos, si lo tienes","Resolución anterior de pensión, si la hay"]},
+    {t:"Sucesión de un familiar", a:"Los bienes dejados, los herederos y si es posible hacerlo ante notario.", d:["Acta de defunción","Documentos de los herederos","Documentos de los bienes","Testamento, si lo hay"]}]},
+  {id:"prev", nome:"Previsional", icone:"escudo", desc:"Jubilaciones, beneficios y revisiones ante el INSS (seguridad social de Brasil).",
+   casos:[
+    {t:"Quiero saber si ya puedo jubilarme", a:"Tu tiempo de contribución y las reglas de transición que se aplican a ti.", d:["Extracto del CNIS (Meu INSS)","Libretas de trabajo","Comprobantes de aportes, si los tienes","Documentos personales"]},
+    {t:"Me negaron el beneficio", a:"El motivo de la negativa y si cabe recurso o acción judicial.", d:["Carta de denegación del INSS","Número del beneficio","Informes y exámenes, si es por salud","Extracto del CNIS"]}]},
+  {id:"cons", nome:"Consumidor", icone:"sacola", desc:"Cobros indebidos, productos defectuosos e inclusión en listas de morosos.",
+   casos:[
+    {t:"Cobro indebido o nombre en lista de morosos", a:"Si la deuda existe, si se cobró correctamente y si corresponde indemnización.", d:["Facturas y boletas de pago","Comprobante de la inclusión como moroso","Números de atención","Capturas de conversaciones con la empresa"]},
+    {t:"Producto o servicio con problemas", a:"El defecto, el plazo de garantía y los intentos de solución con la empresa.", d:["Factura","Fotos del problema","Números de atención y correos","Orden de servicio, si la hay"]}]},
+  {id:"emp", nome:"Empresarial", icone:"predio", desc:"Contratos, apertura de empresas y cobranzas.",
+   casos:[
+    {t:"Necesito un contrato bien hecho", a:"El tipo de negocio, los riesgos involucrados y las cláusulas que te protegen.", d:["Datos de las partes","Borrador o modelo actual, si lo tienes","Montos y plazos acordados"]},
+    {t:"Un cliente no paga lo que debe", a:"Los documentos de la deuda y la mejor forma de cobro.", d:["Contrato o pedido","Facturas","Comprobantes de entrega","Conversaciones sobre el pago"]}]},
+  {id:"imob", nome:"Inmobiliario", icone:"chave", desc:"Compraventa, alquiler, usucapión y regularización.",
+   casos:[
+    {t:"Voy a comprar un inmueble", a:"La situación del inmueble y del vendedor, para evitar sorpresas después de la compra.", d:["Matrícula actualizada del inmueble","Documentos del vendedor","Propuesta o contrato","Certificados de deudas (impuesto predial, condominio)"]},
+    {t:"Problema con el alquiler", a:"El contrato, los pagos y lo que la ley prevé para tu situación.", d:["Contrato de alquiler","Comprobantes de pago","Notificaciones recibidas","Fotos del inmueble, si es sobre reparaciones"]}]}
+];
+
+const FAQ = [
+  ["¿Cuánto cuesta la primera consulta?","El valor de la consulta se informa al agendar. Los honorarios del caso se acuerdan por escrito, después del análisis y antes de iniciar cualquier servicio."],
+  ["¿Atienden en línea?","Sí. Hacemos consultas por videollamada y seguimos procesos de todo Brasil por el sistema electrónico de los tribunales."],
+  ["¿Mi información es confidencial?","Siempre. El secreto profesional es un deber del abogado, y tus datos se tratan conforme a la LGPD."],
+  ["¿Cuánto tarda un proceso?","Depende del área y del tribunal. En la consulta explicamos la estimación para tu caso y las alternativas más rápidas, como acuerdos."],
+  ["¿Necesito llevar todos los documentos?","No necesitas tenerlo todo para la primera conversación. Usa la guía de arriba para saber qué reunir; lo que falte, te orientamos cómo conseguirlo."]
+];
+/* ================= fim da configuração ================= */
+
+const $ = s => document.querySelector(s);
+const esc = s => String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const wa = t => `https://wa.me/${ESCRITORIO.whatsapp}?text=${encodeURIComponent(t)}`;
+const abrirLink = url => { const a=document.createElement("a"); a.href=url; a.target="_blank"; a.rel="noopener"; document.body.appendChild(a); a.click(); a.remove(); };
+const ICON = {
+  pasta:'<rect x="3" y="7" width="18" height="13" rx="1"/><path d="M9 7V5a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2M3 12h18"/>',
+  casa:'<path d="M4 11l8-6 8 6v9H4Z"/><path d="M10 20v-5h4v5"/>',
+  escudo:'<path d="M12 3l8 3v6c0 4.5-3.4 8-8 9-4.6-1-8-4.5-8-9V6Z"/>',
+  sacola:'<path d="M5 8h14l-1.2 12H6.2Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/>',
+  predio:'<rect x="5" y="3" width="14" height="18"/><path d="M9 7h2M13 7h2M9 11h2M13 11h2M9 15h2M13 15h2"/>',
+  chave:'<circle cx="8" cy="15" r="4"/><path d="M11 12l9-9M17 6l3 3M15 8l2 2"/>'
+};
+const ico = (k,c="#c27c52",s=34) => `<svg width="${s}" height="${s}" viewBox="0 0 24 24" fill="none" stroke="${c}" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICON[k]}</svg>`;
+const seta = '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
+
+/* áreas */
+$("#areas-g").innerHTML = AREAS.map((a,i)=>`
+  <article class="area">
+    <span class="num">${String(i+1).padStart(2,"0")}</span>
+    ${ico(a.icone)}
+    <h3>${esc(a.nome)}</h3>
+    <p>${esc(a.desc)}</p>
+    <a href="#guia" data-area="${esc(a.id)}"><span>Preparar consulta</span>${seta}</a>
+  </article>`).join("");
+
+/* guia */
+let area=null, caso=null, marcados=new Set();
+function marcarPasso(n){ document.querySelectorAll("#passos-g li").forEach((li,i)=>li.classList.toggle("on",i<=n)); }
+function render(){
+  const p=$("#painel");
+  if(!area){
+    marcarPasso(0);
+    p.innerHTML=`<div class="anim"><h3>¿Cuál es el área de tu caso?</h3><p class="sub">Si no estás seguro, elige la más cercana.</p>
+      <div class="opc">${AREAS.map(a=>`<button type="button" data-a="${esc(a.id)}">${ico(a.icone,"#c27c52",24)}${esc(a.nome)}</button>`).join("")}</div></div>`;
+  } else if(caso===null){
+    marcarPasso(1);
+    p.innerHTML=`<div class="anim"><span class="tag">${esc(area.nome)}</span><h3 style="margin-top:12px">¿Qué está pasando?</h3><p class="sub">Elige la situación más parecida a la tuya.</p>
+      <div class="opc lista">${area.casos.map((c,i)=>`<button type="button" data-c="${i}">${seta}${esc(c.t)}</button>`).join("")}</div></div>
+      <div class="acoes" style="margin-top:20px"><button class="voltar" type="button" data-voltar>← Cambiar de área</button></div>`;
+  } else {
+    marcarPasso(2);
+    const c=area.casos[caso], total=c.d.length, feitos=c.d.filter((_,i)=>marcados.has(i)).length;
+    p.innerHTML=`<div class="anim">
+      <div class="res-topo"><span class="tag">${esc(area.nome)}</span></div>
+      <h3>${esc(c.t)}</h3>
+      <div class="analisa"><b>El abogado analizará:</b> ${esc(c.a)}</div>
+      <div class="docs-cab">Documentos para reunir <span>${feitos} de ${total}</span></div>
+      <div class="barra"><i style="width:${feitos/total*100}%"></i></div>
+      <ul class="docs">${c.d.map((d,i)=>`<li><label><input type="checkbox" data-d="${i}" ${marcados.has(i)?"checked":""}><span>${esc(d)}</span></label></li>`).join("")}</ul>
+      </div>
+      <div class="acoes"><button class="btn" type="button" data-enviar>Enviar resumen por WhatsApp ${seta}</button><button class="voltar" type="button" data-voltar>← Volver</button></div>
+      <p class="aviso">Esta guía es informativa y no reemplaza el análisis de un abogado.</p>`;
+  }
+}
+$("#painel").addEventListener("click",e=>{
+  const ba=e.target.closest("[data-a]"), bc=e.target.closest("[data-c]");
+  if(ba){ area=AREAS.find(a=>a.id===ba.dataset.a); caso=null; marcados.clear(); render(); return; }
+  if(bc){ caso=+bc.dataset.c; marcados.clear(); render(); return; }
+  if(e.target.closest("[data-voltar]")){ if(caso!==null){caso=null;} else {area=null;} marcados.clear(); render(); return; }
+  if(e.target.closest("[data-enviar]")){
+    const c=area.casos[caso];
+    const docs=c.d.map((d,i)=>`${marcados.has(i)?"✓":"•"} ${d}`).join("\n");
+    abrirLink(wa(`¡Hola! Me gustaría agendar una consulta.\n\nÁrea: ${area.nome}\nSituación: ${c.t}\n\nDocumentos (✓ = ya lo tengo):\n${docs}`));
+  }
+});
+$("#painel").addEventListener("change",e=>{
+  const cb=e.target.closest("[data-d]"); if(!cb) return;
+  const i=+cb.dataset.d; cb.checked?marcados.add(i):marcados.delete(i);
+  const c=area.casos[caso], feitos=marcados.size;
+  $("#painel .docs-cab span").textContent=`${feitos} de ${c.d.length}`;
+  $("#painel .barra i").style.width=`${feitos/c.d.length*100}%`;
+});
+$("#areas-g").addEventListener("click",e=>{ const l=e.target.closest("[data-area]"); if(!l) return; area=AREAS.find(a=>a.id===l.dataset.area); caso=null; marcados.clear(); render(); });
+
+/* FAQ */
+$("#faq").innerHTML = FAQ.map((f,i)=>`<details ${i===0?"open":""}><summary>${esc(f[0])}</summary><p>${esc(f[1])}</p></details>`).join("");
+
+/* contato */
+$("#f-area").innerHTML = ["Aún no sé",...AREAS.map(a=>a.nome)].map(n=>`<option>${esc(n)}</option>`).join("");
+const tel=$("#f-tel");
+tel.addEventListener("input",()=>{let d=tel.value.replace(/\D/g,"").slice(0,11);tel.value=d.length>6?`(${d.slice(0,2)}) ${d.slice(2,d.length-4)}-${d.slice(-4)}`:d.length>2?`(${d.slice(0,2)}) ${d.slice(2)}`:d;});
+$("#form").addEventListener("submit",e=>{
+  e.preventDefault();
+  const nome=$("#f-nome").value.trim(), fone=tel.value.replace(/\D/g,""), lgpd=$("#f-lgpd").checked;
+  $("#e-nome").textContent=nome.length<2?"Indica tu nombre.":"";
+  $("#e-tel").textContent=fone.length<10?"Indica un WhatsApp con código de área.":"";
+  $("#e-lgpd").textContent=lgpd?"":"Marca la autorización para que podamos responderte.";
+  if(nome.length<2||fone.length<10||!lgpd) return;
+  const resumo=$("#f-msg").value.trim();
+  const link=wa(`¡Hola! Me llamo ${nome} y me gustaría agendar una consulta.\nÁrea: ${$("#f-area").value}\nWhatsApp: ${tel.value}`+(resumo?`\nResumen: ${resumo}`:""));
+  const ok=$("#ok"); ok.style.display="block"; ok.innerHTML=`Gracias, ${esc(nome)}. <a href="${link}" target="_blank" rel="noopener">Toca aquí si WhatsApp no se abre solo</a>.`;
+  abrirLink(link);
+});
+
+/* textos */
+$("#i-end").textContent=ESCRITORIO.endereco; $("#i-hor").textContent=ESCRITORIO.horario;
+$("#wa").href=wa("¡Hola! Vengo del sitio y me gustaría hablar con un abogado.");
+$("#ano").textContent=new Date().getFullYear();
+
+/* rolagem e animações */
+const topo=$("#topo");
+addEventListener("scroll",()=>topo.classList.toggle("solid",scrollY>40),{passive:true});
+const obs=new IntersectionObserver(es=>es.forEach(en=>{ if(en.isIntersecting){ en.target.classList.add("on"); obs.unobserve(en.target); } }),{threshold:.12});
+document.querySelectorAll(".reveal,.hero").forEach(el=>obs.observe(el));
+render();
+}
+</script>
+<style id="i18n-sw-css">.i18n-sw{position:fixed;left:16px;bottom:16px;z-index:60;display:flex;gap:2px;padding:4px;border-radius:999px;background:rgba(20,20,20,.78);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);box-shadow:0 8px 24px rgba(0,0,0,.25);font:600 12px/1 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;letter-spacing:.06em}.i18n-sw a{color:#e9e6e1;text-decoration:none;padding:8px 10px;border-radius:999px;min-width:36px;text-align:center}.i18n-sw a:hover{background:rgba(255,255,255,.12)}.i18n-sw a[aria-current=true]{background:#fff;color:#111}.i18n-sw a:focus-visible{outline:2px solid #fff;outline-offset:2px}</style><nav class="i18n-sw" aria-label="Idioma"><a href="../" hreflang="pt" lang="pt" aria-current="false">PT</a><a href="../en/" hreflang="en" lang="en" aria-current="false">EN</a><a href="./" hreflang="es" lang="es" aria-current="true">ES</a></nav>
+</body>
+</html>
