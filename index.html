@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Forja Training Club</title>
+<meta name="claude:search" content="Site de uma academia fictícia, feito como projeto conceito de portfólio. Tem modalidades com fotos, grade de aulas por dia que destaca a próxima aula, planos com troca entre mensal e anual e agendamento de aula experimental pelo WhatsApp. Visual de alto contraste em grafite, branco giz e vermelho sinal, com tipografia condensada.">
+<meta name="description" content="Forja Training Club: musculação, funcional, cross e força. Veja a grade de aulas, compare planos e agende sua aula experimental.">
+<meta name="theme-color" content="#121212">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#121212;--bg2:#1a1a1a;--card:#1f1f1f;--chalk:#f2efe9;--soft:#a3a09a;--red:#ff3b2f;--red-d:#d92c21;--line:#2d2d2d}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px;overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--chalk);font:16px/1.6 Archivo,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:Anton,Impact,"Arial Narrow",sans-serif;font-weight:400;line-height:.95;margin:0;text-transform:uppercase;letter-spacing:.005em}
+h2{font-size:clamp(46px,7vw,96px)}h2 em,h1 em{font-style:normal;color:var(--red)}
+img{max-width:100%;display:block}
+.wrap{max-width:1280px;margin:0 auto;padding:0 22px}
+section{padding:110px 0}
+.lead{color:var(--soft);font-size:18px;max-width:54ch}
+.tag{display:inline-flex;align-items:center;gap:10px;font-weight:800;font-size:13px;letter-spacing:.14em;color:var(--red);margin-bottom:18px}
+.tag::before{content:"";width:10px;height:10px;background:var(--red)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:0 30px;background:var(--red);color:#fff;font:800 16px Archivo,sans-serif;text-decoration:none;border:0;cursor:pointer;text-transform:uppercase;letter-spacing:.04em;clip-path:polygon(0 0,100% 0,100% calc(100% - 14px),calc(100% - 14px) 100%,0 100%);transition:background .25s,transform .25s}
+.btn:hover{background:var(--red-d);transform:translateY(-2px)}
+.btn.line{background:transparent;box-shadow:inset 0 0 0 2px var(--chalk);clip-path:none}.btn.line:hover{background:var(--chalk);color:var(--bg)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.reveal{opacity:0;transform:translateY(40px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}.reveal.on{opacity:1;transform:none}
+.d1{transition-delay:.1s}.d2{transition-delay:.2s}.d3{transition-delay:.3s}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<!-- ============ Cabeçalho ============ -->
+<style>
+header{position:fixed;top:0;left:0;right:0;z-index:40;transition:background .3s,border-color .3s;border-bottom:1px solid transparent}
+header.solid{background:#121212f0;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-color:var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:76px;gap:16px}
+.logo{display:flex;align-items:center;gap:10px;color:var(--chalk);text-decoration:none;font:28px Anton,sans-serif;letter-spacing:.04em}
+.logo i{width:30px;height:30px;background:var(--red);display:grid;place-items:center;clip-path:polygon(0 0,100% 0,100% 70%,70% 100%,0 100%)}
+header nav{display:flex;gap:28px}
+header nav a{color:#d6d3cd;text-decoration:none;font-weight:600;font-size:15px;text-transform:uppercase;letter-spacing:.06em}
+header nav a:hover{color:var(--red)}
+header .btn{min-height:46px;padding:0 20px;font-size:14px}
+@media(max-width:920px){header nav{display:none}}
+@media(max-width:420px){header .btn{padding:0 14px;font-size:13px}}
+</style>
+<header id="topo">
+  <div class="wrap">
+    <a class="logo" href="#inicio" aria-label="Forja Training Club, início"><i><svg width="16" height="16" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7Z"/></svg></i>FORJA</a>
+    <nav aria-label="Seções">
+      <a href="#modalidades">Modalidades</a>
+      <a href="#grade">Grade</a>
+      <a href="#planos">Planos</a>
+      <a href="#duvidas">Dúvidas</a>
+    </nav>
+    <a class="btn" href="#experimental">Aula grátis</a>
+  </div>
+</header>
+
+<!-- ============ Hero ============ -->
+<style>
+.hero{padding:0;min-height:100vh;min-height:100svh;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);position:relative;overflow:hidden}
+.hero .txt{display:flex;flex-direction:column;justify-content:flex-end;padding:140px 40px 70px max(22px,calc((100vw - 1280px)/2 + 22px));position:relative;z-index:2}
+.hero h1{font-size:clamp(64px,9.6vw,150px);line-height:.92}
+.hero h1 span{display:block;overflow:hidden;padding-top:.1em}
+.hero h1 span b{display:block;font-weight:400;transform:translateY(105%);transition:transform 1s cubic-bezier(.2,.7,.2,1)}
+.hero.on h1 span b{transform:none}
+.hero.on h1 span:nth-child(2) b{transition-delay:.12s}.hero.on h1 span:nth-child(3) b{transition-delay:.24s}
+.hero p{font-size:19px;color:#c9c6c0;max-width:44ch;margin:28px 0 36px}
+.ctas{display:flex;flex-wrap:wrap;gap:14px}
+.hero .foto{position:relative;overflow:hidden}
+.hero .foto img{width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.15);transform:scale(1.12);transition:transform 2s cubic-bezier(.2,.7,.2,1)}
+.hero.on .foto img{transform:scale(1)}
+.hero .foto::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--bg) 0%,transparent 35%),linear-gradient(0deg,#121212cc,transparent 40%)}
+.ao-vivo{position:absolute;right:24px;bottom:28px;z-index:3;background:#121212e6;border:1px solid var(--line);padding:14px 18px;display:flex;gap:12px;align-items:center;max-width:300px}
+.ao-vivo .ponto{width:10px;height:10px;border-radius:50%;background:var(--red);flex:none;box-shadow:0 0 0 0 #ff3b2f99;animation:pulso 1.6s infinite}
+@keyframes pulso{70%{box-shadow:0 0 0 12px #ff3b2f00}100%{box-shadow:0 0 0 0 #ff3b2f00}}
+.ao-vivo small{display:block;color:var(--soft);font-size:12px;text-transform:uppercase;letter-spacing:.1em}
+.ao-vivo b{font-size:15px}
+@media(max-width:900px){.hero{grid-template-columns:1fr;grid-template-rows:auto 60vh}.hero .txt{padding:120px 22px 40px}.hero .foto::after{background:linear-gradient(180deg,var(--bg) 0%,transparent 30%)}}
+</style>
+<section class="hero" id="inicio">
+  <div class="txt">
+    <h1 aria-label="Forje a sua melhor versão"><span><b>Forje a</b></span><span><b>sua melhor</b></span><span><b><em>versão.</em></b></span></h1>
+    <p>Treino com método, coaches presentes e uma comunidade que puxa você para cima. Do primeiro dia ao seu próximo recorde.</p>
+    <div class="ctas"><a class="btn" href="#experimental">Agendar aula grátis</a><a class="btn line" href="#grade">Ver grade de aulas</a></div>
+  </div>
+  <div class="foto">
+    <img src="imagens/hero.jpg" alt="Mulher concentrada se preparando para um agachamento com barra" fetchpriority="high">
+    <div class="ao-vivo" aria-live="polite"><span class="ponto"></span><div><small id="av-rotulo">Próxima aula</small><b id="av-texto">—</b></div></div>
+  </div>
+</section>
+
+<!-- ============ Faixa ============ -->
+<style>
+.faixa{background:var(--red);overflow:hidden;padding:18px 0;border-top:1px solid #0002}
+.faixa .trilho{display:flex;width:max-content;animation:corre 26s linear infinite}
+.faixa span{font:clamp(28px,3.4vw,44px) Anton,sans-serif;text-transform:uppercase;padding:0 22px;display:flex;align-items:center;gap:44px;white-space:nowrap;color:#fff}
+.faixa span::after{content:"";width:16px;height:16px;background:#121212;transform:rotate(45deg)}
+@keyframes corre{to{transform:translateX(-50%)}}
+</style>
+<div class="faixa" aria-hidden="true"><div class="trilho" id="trilho"></div></div>
+
+<!-- ============ Modalidades ============ -->
+<style>
+.mods{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:50px}
+.mod{position:relative;aspect-ratio:3/4.4;overflow:hidden;background:#000;isolation:isolate}
+.mod img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:grayscale(.85) brightness(.7);transition:filter .6s,transform 1s cubic-bezier(.2,.7,.2,1)}
+.mod:hover img,.mod:focus-within img{filter:grayscale(0) brightness(.55);transform:scale(1.06)}
+.mod .c{position:absolute;inset:auto 0 0;padding:24px;z-index:1;background:linear-gradient(0deg,#000d,transparent)}
+.mod .n{font:16px Anton,sans-serif;color:var(--red)}
+.mod h3{font-size:clamp(32px,3vw,42px);margin:6px 0 8px}
+.mod p{margin:0;color:#d6d3cd;font-size:15px;max-height:0;opacity:0;overflow:hidden;transition:max-height .5s,opacity .5s}
+.mod:hover p,.mod:focus-within p{max-height:120px;opacity:1}
+.mod .nivel{display:flex;gap:4px;margin-top:12px}
+.mod .nivel i{width:22px;height:5px;background:#ffffff33}.mod .nivel i.on{background:var(--red)}
+@media(max-width:980px){.mods{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.mods{grid-template-columns:1fr}.mod{aspect-ratio:4/3.4}.mod p{max-height:none;opacity:1}}
+</style>
+<section id="modalidades">
+  <div class="wrap">
+    <div class="reveal"><div class="tag">MODALIDADES</div><h2>Escolha seu <em>estilo</em> de treino</h2></div>
+    <div class="mods" id="mods"></div>
+  </div>
+</section>
+
+<!-- ============ Grade de aulas ============ -->
+<style>
+.grade{background:var(--bg2)}
+.cab{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:34px}
+.dias{display:flex;gap:6px;flex-wrap:wrap}
+.dias button{min-width:64px;min-height:64px;padding:8px 10px;border:1px solid var(--line);background:var(--card);color:var(--chalk);cursor:pointer;display:grid;place-items:center;font:800 13px Archivo,sans-serif;text-transform:uppercase;letter-spacing:.08em;transition:all .2s;position:relative}
+.dias button b{font:24px Anton,sans-serif;display:block;letter-spacing:0}
+.dias button[aria-pressed=true]{background:var(--red);border-color:var(--red)}
+.dias button .hj{position:absolute;top:-8px;left:50%;transform:translateX(-50%);background:var(--chalk);color:var(--bg);font-size:10px;padding:1px 6px}
+.filtro{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}
+.filtro button{min-height:40px;padding:0 14px;border:1px solid var(--line);background:transparent;color:var(--soft);font:700 13px Archivo,sans-serif;cursor:pointer;text-transform:uppercase;letter-spacing:.06em}
+.filtro button[aria-pressed=true]{color:var(--chalk);border-color:var(--chalk)}
+.aulas{display:grid;gap:8px}
+.aula{display:grid;grid-template-columns:110px minmax(0,1.4fr) minmax(0,1fr) 130px 150px;gap:18px;align-items:center;padding:16px 20px;background:var(--card);border-left:4px solid transparent;transition:background .2s,border-color .2s;animation:sobe .45s both}
+.aula:hover{background:#262626}
+.aula.prox{border-left-color:var(--red);background:#2a1a19}
+.aula.passou{opacity:.42}
+@keyframes sobe{from{opacity:0;transform:translateY(10px)}}
+.aula .hora{font:30px Anton,sans-serif}
+.aula .nome{font-weight:800;font-size:17px;text-transform:uppercase;letter-spacing:.03em}
+.aula .nome small{display:block;font-weight:500;color:var(--soft);text-transform:none;letter-spacing:0;font-size:14px}
+.aula .coach{color:#d6d3cd;font-size:15px}
+.int{display:flex;gap:3px;align-items:center}
+.int i{width:14px;height:14px;background:#ffffff22;transform:skewX(-12deg)}.int i.on{background:var(--red)}
+.int span{margin-left:8px;font-size:12px;color:var(--soft);text-transform:uppercase;letter-spacing:.06em}
+.aula a{justify-self:end;color:var(--chalk);font-weight:800;font-size:13px;text-transform:uppercase;letter-spacing:.06em;text-decoration:none;border:1px solid var(--chalk);padding:10px 14px;min-height:44px;display:inline-flex;align-items:center}
+.aula a:hover{background:var(--chalk);color:var(--bg)}
+.badge-prox{display:inline-block;background:var(--red);color:#fff;font-size:11px;font-weight:800;padding:2px 7px;margin-left:8px;letter-spacing:.08em;vertical-align:middle}
+.vazio{padding:40px;text-align:center;color:var(--soft);background:var(--card)}
+@media(max-width:900px){.aula{grid-template-columns:80px minmax(0,1fr) auto;grid-template-areas:"h n a" "h c i"}.aula .hora{grid-area:h;font-size:26px}.aula .nome{grid-area:n}.aula .coach{grid-area:c}.aula .int{grid-area:i;justify-self:end}.aula a{grid-area:a}}
+@media(max-width:520px){.dias button{min-width:52px;min-height:58px}.aula{grid-template-columns:64px minmax(0,1fr);grid-template-areas:"h n" "h c" "i a"}.aula a{justify-self:end}.aula .int{justify-self:start}}
+</style>
+<section class="grade" id="grade">
+  <div class="wrap">
+    <div class="cab">
+      <div class="reveal"><div class="tag">GRADE DE AULAS</div><h2>Bora <em>treinar</em> hoje?</h2></div>
+      <div class="dias reveal d1" id="dias" role="group" aria-label="Dia da semana"></div>
+    </div>
+    <div class="filtro" id="filtro" role="group" aria-label="Filtrar modalidade"></div>
+    <div class="aulas" id="aulas" aria-live="polite"></div>
+  </div>
+</section>
+
+<!-- ============ Números ============ -->
+<style>
+.banda{position:relative;padding:150px 0;overflow:hidden}
+.banda img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:grayscale(.6) brightness(.35)}
+.banda .wrap{position:relative;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:30px}
+.banda b{display:block;font:clamp(56px,7vw,96px)/1 Anton,sans-serif;color:var(--chalk)}
+.banda b em{font-style:normal;color:var(--red)}
+.banda span{color:#d6d3cd;font-weight:600;text-transform:uppercase;letter-spacing:.08em;font-size:13px}
+@media(max-width:820px){.banda .wrap{grid-template-columns:1fr 1fr}}
+</style>
+<section class="banda" aria-label="A Forja em números">
+  <img src="imagens/cordas.jpg" alt="" aria-hidden="true" loading="lazy">
+  <div class="wrap">
+    <div class="reveal"><b><span data-conta="aulas">0</span><em>+</em></b><span>aulas por semana</span></div>
+    <div class="reveal d1"><b><span data-conta="mods">0</span></b><span>modalidades</span></div>
+    <div class="reveal d2"><b>6<em>h</em></b><span>abrimos cedo</span></div>
+    <div class="reveal d3"><b>23<em>h</em></b><span>fechamos tarde</span></div>
+  </div>
+</section>
+
+<!-- ============ Planos ============ -->
+<style>
+.toggle{display:inline-flex;border:1px solid var(--line);padding:4px;background:var(--card)}
+.toggle button{min-height:46px;padding:0 20px;border:0;background:transparent;color:var(--soft);font:800 14px Archivo,sans-serif;cursor:pointer;text-transform:uppercase;letter-spacing:.06em}
+.toggle button[aria-pressed=true]{background:var(--chalk);color:var(--bg)}
+.toggle .eco{color:var(--red);margin-left:6px}
+.toggle button[aria-pressed=true] .eco{color:var(--red-d)}
+.planos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:40px;align-items:stretch}
+.plano{background:var(--card);padding:34px;display:flex;flex-direction:column;gap:14px;border:1px solid var(--line);position:relative}
+.plano.top{background:var(--chalk);color:var(--bg);border-color:var(--chalk);transform:translateY(-14px)}
+.plano.top .sub,.plano.top li{color:#4a4743}
+.plano .fita{position:absolute;top:-14px;left:34px;background:var(--red);color:#fff;font-weight:800;font-size:12px;letter-spacing:.1em;padding:6px 12px;text-transform:uppercase}
+.plano h3{font-size:40px}
+.plano .sub{color:var(--soft);margin:0;font-size:15px}
+.preco{display:flex;align-items:baseline;gap:6px;margin:8px 0}
+.preco small{font-weight:700;font-size:16px}
+.preco b{font:64px/1 Anton,sans-serif;transition:opacity .2s}
+.preco span{color:var(--soft);font-size:14px}
+.plano.top .preco span{color:#6b6762}
+.economia{font-size:13px;font-weight:800;color:var(--red);min-height:20px;text-transform:uppercase;letter-spacing:.05em}
+.plano ul{list-style:none;margin:0;padding:0;display:grid;gap:10px;font-size:15px;color:#d6d3cd}
+.plano li{display:flex;gap:10px;align-items:flex-start}
+.plano li::before{content:"";flex:none;width:14px;height:8px;border-left:2.5px solid var(--red);border-bottom:2.5px solid var(--red);transform:rotate(-45deg);margin-top:5px}
+.plano .btn{margin-top:auto;width:100%}
+.plano:not(.top) .btn{background:transparent;box-shadow:inset 0 0 0 2px var(--chalk);clip-path:none}
+.plano:not(.top) .btn:hover{background:var(--chalk);color:var(--bg)}
+.obs{color:var(--soft);font-size:13px;margin-top:26px}
+@media(max-width:940px){.planos{grid-template-columns:1fr}.plano.top{transform:none}}
+</style>
+<section id="planos">
+  <div class="wrap">
+    <div class="cab">
+      <div class="reveal"><div class="tag">PLANOS</div><h2>Sem letra <em>miúda</em></h2></div>
+      <div class="toggle reveal d1" id="toggle" role="group" aria-label="Período do plano"><button type="button" data-p="mensal" aria-pressed="true">Mensal</button><button type="button" data-p="anual" aria-pressed="false">Anual <span class="eco">-20%</span></button></div>
+    </div>
+    <div class="planos" id="planos-g"></div>
+    <p class="obs">Valores ilustrativos deste projeto conceito. Sem taxa de matrícula na primeira semana.</p>
+  </div>
+</section>
+
+<!-- ============ Aula experimental ============ -->
+<style>
+.exp{padding:0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);background:var(--bg2)}
+.exp .foto{position:relative;min-height:560px;overflow:hidden}
+.exp .foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:grayscale(.3) brightness(.8)}
+.exp .foto::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent 60%,var(--bg2))}
+.exp .form{padding:90px max(22px,calc((100vw - 1280px)/2 + 22px)) 90px 50px}
+.exp h2{font-size:clamp(44px,5.6vw,80px)}
+form.f{display:grid;gap:16px;margin-top:30px}
+form.f label{display:grid;gap:7px;font-weight:700;font-size:13px;text-transform:uppercase;letter-spacing:.08em;color:#d6d3cd}
+form.f input,form.f select{font:16px Archivo,sans-serif;min-height:54px;padding:0 16px;border:1px solid var(--line);background:var(--card);color:var(--chalk);width:100%;border-radius:0}
+.r2{display:grid;grid-template-columns:1fr 1fr;gap:14px;align-items:start}
+.err{color:#ff8a80;font-size:13px;min-height:1em;font-weight:600;text-transform:none;letter-spacing:0}
+.ok{display:none;background:#2a1a19;border-left:4px solid var(--red);padding:14px;font-size:14px}
+.ok a{color:var(--chalk);font-weight:800}
+@media(max-width:900px){.exp{grid-template-columns:1fr}.exp .foto{min-height:320px}.exp .foto::after{background:linear-gradient(0deg,var(--bg2),transparent 50%)}.exp .form{padding:40px 22px 90px}}
+@media(max-width:480px){.r2{grid-template-columns:1fr}}
+</style>
+<section class="exp" id="experimental">
+  <div class="foto"><img src="imagens/costas.jpg" alt="Mulher fazendo desenvolvimento com barra no rack" loading="lazy"></div>
+  <div class="form reveal">
+    <div class="tag">AULA EXPERIMENTAL</div>
+    <h2>Seu primeiro treino é <em>por nossa conta</em></h2>
+    <p class="lead" style="margin-top:18px">Escolha a modalidade e o dia. Um coach acompanha você do aquecimento ao último exercício.</p>
+    <form class="f" id="form" novalidate>
+      <div class="r2">
+        <label>Nome<input id="f-nome" autocomplete="name" placeholder="Seu nome"><span class="err" id="e-nome"></span></label>
+        <label>WhatsApp<input id="f-tel" inputmode="tel" autocomplete="tel" placeholder="(00) 00000-0000"><span class="err" id="e-tel"></span></label>
+      </div>
+      <div class="r2">
+        <label>Modalidade<select id="f-mod"></select></label>
+        <label>Dia<select id="f-dia"></select></label>
+      </div>
+      <button class="btn" type="submit" style="width:100%">Quero minha aula grátis</button>
+      <div class="ok" id="ok" role="status"></div>
+    </form>
+  </div>
+</section>
+
+<!-- ============ Dúvidas ============ -->
+<style>
+.faq .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:60px}
+details{border-bottom:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:16px;align-items:center;min-height:72px;font-weight:800;font-size:18px;text-transform:uppercase;letter-spacing:.02em}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font:32px Anton,sans-serif;color:var(--red);transition:transform .3s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{margin:0 0 22px;color:var(--soft);max-width:60ch}
+@media(max-width:860px){.faq .wrap{grid-template-columns:1fr;gap:20px}}
+</style>
+<section class="faq" id="duvidas">
+  <div class="wrap">
+    <div class="reveal"><div class="tag">DÚVIDAS</div><h2>Antes de <em>começar</em></h2></div>
+    <div class="reveal d1" id="faq"></div>
+  </div>
+</section>
+
+<!-- ============ Rodapé ============ -->
+<style>
+footer{border-top:1px solid var(--line);padding:56px 0 30px;color:var(--soft);font-size:15px}
+footer .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px}
+footer h4{color:var(--chalk);font:800 13px Archivo,sans-serif;margin:0 0 12px;text-transform:uppercase;letter-spacing:.1em}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+footer a{color:#d6d3cd;text-decoration:none}footer a:hover{color:var(--red)}
+.cred{border-top:1px solid var(--line);margin-top:40px;padding-top:22px;font-size:13px;color:#77746f;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.wa{position:fixed;right:20px;bottom:20px;z-index:30;width:60px;height:60px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 12px 28px #0006;transition:transform .25s}
+.wa:hover{transform:scale(1.08)}
+@media(max-width:760px){footer .cols{grid-template-columns:1fr}}
+</style>
+<footer>
+  <div class="wrap">
+    <div class="cols">
+      <div><a class="logo" href="#inicio"><i><svg width="16" height="16" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7Z"/></svg></i>FORJA</a><p style="margin:14px 0 0;max-width:36ch">Training club de musculação, funcional, cross e força.</p></div>
+      <div><h4>Horários</h4><ul id="horarios"></ul></div>
+      <div><h4>Endereço</h4><ul><li id="i-end"></li><li id="i-ig"></li></ul></div>
+    </div>
+    <div class="cred"><span>© <span id="ano"></span> Forja Training Club · Projeto conceito de portfólio</span><span>Fotos: Unsplash (Sushil Ghimire, Victor Freitas, John Arano, Karsten Winegeart, Rodrigo Rodrigues)</span></div>
+  </div>
+</footer>
+<a class="wa" id="wa" href="#" target="_blank" rel="noopener" aria-label="Falar pelo WhatsApp"><svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M12 2a10 10 0 0 0-8.7 15l-1.3 5 5.1-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .3-3.3-.7-2.8-1.2-4.6-4.1-4.7-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.2 1.4 2.5 1.5.3.2.5.1.7-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg></a>
+
+<script>
+{
+/* =========================================================
+   CONFIGURAÇÃO — edite só esta parte
+   ========================================================= */
+const ACADEMIA = {
+  whatsapp: "5585900000000",               // DDI + DDD + número, só dígitos
+  endereco: "Rua do Ferro, 88 · Centro",
+  instagram: "@forja.club",
+  horarios: ["Seg a sex · 6h às 23h","Sábado · 8h às 14h","Domingo · fechado"]
+};
+
+const MODALIDADES = [
+  {id:"musc", nome:"Musculação", foto:"imagens/barra.jpg", nivel:2, texto:"Treino de força com acompanhamento e planilha montada para o seu objetivo."},
+  {id:"func", nome:"Funcional", foto:"imagens/cordas.jpg", nivel:2, texto:"Movimentos do dia a dia, condicionamento e coordenação em aulas dinâmicas."},
+  {id:"cross", nome:"Cross Training", foto:"imagens/levantamento.jpg", nivel:3, texto:"Alta intensidade com levantamento, ginástica e cardio. Escalável para todos."},
+  {id:"forca", nome:"Força Feminina", foto:"imagens/costas.jpg", nivel:2, texto:"Turmas focadas em técnica de levantamento, com coaches especialistas."}
+];
+
+/* Grade: dia (1=seg ... 6=sáb), hora, modalidade, coach, intensidade 1 a 3 */
+const GRADE = [
+  [1,"06:00","cross","Rafa",3],[1,"07:00","func","Bia",2],[1,"12:15","func","Bia",2],[1,"18:00","cross","Rafa",3],[1,"19:00","forca","Lu",2],[1,"20:00","musc","Davi",1],
+  [2,"06:00","func","Bia",2],[2,"07:00","cross","Rafa",3],[2,"12:15","musc","Davi",1],[2,"18:00","forca","Lu",2],[2,"19:00","cross","Theo",3],[2,"20:00","func","Bia",2],
+  [3,"06:00","cross","Theo",3],[3,"07:00","forca","Lu",2],[3,"12:15","func","Bia",2],[3,"18:00","cross","Rafa",3],[3,"19:00","func","Bia",2],[3,"20:00","musc","Davi",1],
+  [4,"06:00","func","Bia",2],[4,"07:00","cross","Rafa",3],[4,"12:15","forca","Lu",2],[4,"18:00","musc","Davi",1],[4,"19:00","cross","Theo",3],[4,"20:00","forca","Lu",2],
+  [5,"06:00","cross","Rafa",3],[5,"07:00","func","Bia",2],[5,"12:15","cross","Theo",3],[5,"18:00","func","Bia",2],[5,"19:00","forca","Lu",2],
+  [6,"08:00","cross","Rafa",3],[6,"09:00","func","Bia",2],[6,"10:00","forca","Lu",2],[6,"11:00","cross","Theo",3]
+];
+
+const PLANOS = [
+  {nome:"Base", sub:"Para quem treina por conta própria", mensal:129, itens:["Musculação livre","Avaliação inicial","App com treinos","Horário livre"]},
+  {nome:"Forja", sub:"O mais escolhido", mensal:189, top:true, itens:["Tudo do Base","Aulas ilimitadas","Reavaliação a cada 3 meses","Acesso a todas as modalidades"]},
+  {nome:"Coach", sub:"Acompanhamento individual", mensal:349, itens:["Tudo do Forja","2 sessões semanais com coach","Planilha personalizada","Contato direto com o coach"]}
+];
+
+const FAQ = [
+  ["Nunca treinei. Posso começar?","Pode, e é para você também. Todas as aulas são escaláveis e o coach adapta cargas e movimentos para o seu nível."],
+  ["Preciso marcar horário?","Para as aulas, sim, para garantir sua vaga. A musculação é livre dentro do horário de funcionamento."],
+  ["Tem fidelidade?","O plano mensal não tem fidelidade. O anual oferece desconto em troca do compromisso de 12 meses."],
+  ["O que levar na aula experimental?","Roupa confortável, tênis, garrafa de água e toalha. O resto a gente tem."]
+];
+/* ================= fim da configuração ================= */
+
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const wa=t=>`https://wa.me/${ACADEMIA.whatsapp}?text=${encodeURIComponent(t)}`;
+const abrirLink=url=>{const a=document.createElement("a");a.href=url;a.target="_blank";a.rel="noopener";document.body.appendChild(a);a.click();a.remove();};
+const DIAS=["Dom","Seg","Ter","Qua","Qui","Sex","Sáb"];
+const DIAS_LONGO=["Domingo","Segunda","Terça","Quarta","Quinta","Sexta","Sábado"];
+const modNome=id=>(MODALIDADES.find(m=>m.id===id)||{}).nome||id;
+const agora=new Date(), hojeIdx=agora.getDay();
+const minAgora=agora.getHours()*60+agora.getMinutes();
+const toMin=h=>{const[a,b]=h.split(":");return +a*60+ +b};
+
+/* faixa */
+const fr=[...MODALIDADES.map(m=>m.nome),"Comunidade","Método"];
+$("#trilho").innerHTML=[...fr,...fr].map(f=>`<span>${esc(f)}</span>`).join("");
+
+/* modalidades */
+$("#mods").innerHTML=MODALIDADES.map((m,i)=>`
+  <article class="mod reveal d${i%4}" tabindex="0">
+    <img src="${esc(m.foto)}" alt="${esc(m.nome)}" loading="lazy">
+    <div class="c"><span class="n">0${i+1}</span><h3>${esc(m.nome)}</h3><p>${esc(m.texto)}</p>
+      <div class="nivel" aria-label="Intensidade ${m.nivel} de 3">${[1,2,3].map(n=>`<i class="${n<=m.nivel?"on":""}"></i>`).join("")}</div></div>
+  </article>`).join("");
+
+/* grade */
+let dia = hojeIdx>=1&&hojeIdx<=6 ? hojeIdx : 1;
+let filtroMod="todas";
+function proximaDoDia(d){ if(d!==hojeIdx) return null; return GRADE.filter(g=>g[0]===d).find(g=>toMin(g[1])>minAgora)||null; }
+function renderDias(){
+  $("#dias").innerHTML=[1,2,3,4,5,6].map(d=>`<button type="button" data-d="${d}" aria-pressed="${d===dia}">${d===hojeIdx?'<span class="hj">HOJE</span>':""}${DIAS[d]}<b>${GRADE.filter(g=>g[0]===d).length}</b></button>`).join("");
+}
+function renderFiltro(){
+  $("#filtro").innerHTML=[["todas","Todas"],...MODALIDADES.map(m=>[m.id,m.nome])].map(([id,n])=>`<button type="button" data-m="${id}" aria-pressed="${id===filtroMod}">${esc(n)}</button>`).join("");
+}
+function renderAulas(){
+  const prox=proximaDoDia(dia);
+  const lista=GRADE.filter(g=>g[0]===dia&&(filtroMod==="todas"||g[2]===filtroMod));
+  $("#aulas").innerHTML=lista.length?lista.map((g,i)=>{
+    const passou=dia===hojeIdx&&toMin(g[1])<=minAgora, eProx=prox===g;
+    return `<div class="aula ${eProx?"prox":""} ${passou?"passou":""}" style="animation-delay:${i*.04}s">
+      <span class="hora">${g[1]}</span>
+      <span class="nome">${esc(modNome(g[2]))}${eProx?'<span class="badge-prox">PRÓXIMA</span>':""}<small>${g[4]===3?"Alta intensidade":g[4]===2?"Moderada":"Iniciantes bem-vindos"}</small></span>
+      <span class="coach">Coach ${esc(g[3])}</span>
+      <span class="int" aria-label="Intensidade ${g[4]} de 3">${[1,2,3].map(n=>`<i class="${n<=g[4]?"on":""}"></i>`).join("")}</span>
+      <a href="${wa(`Olá! Quero reservar a aula de ${modNome(g[2])} de ${DIAS_LONGO[g[0]].toLowerCase()} às ${g[1]} com o coach ${g[3]}.`)}" target="_blank" rel="noopener">Reservar</a>
+    </div>`}).join(""):`<div class="vazio">Sem aulas dessa modalidade neste dia. Experimente outro dia.</div>`;
+}
+$("#dias").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;dia=+b.dataset.d;renderDias();renderAulas();});
+$("#filtro").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;filtroMod=b.dataset.m;renderFiltro();renderAulas();});
+
+/* ao vivo no hero */
+(function(){
+  let alvo=null, quando="";
+  for(let k=0;k<7&&!alvo;k++){
+    const d=(hojeIdx+k)%7, lista=GRADE.filter(g=>g[0]===d);
+    const g=k===0?lista.find(x=>toMin(x[1])>minAgora):lista[0];
+    if(g){alvo=g;quando=k===0?"hoje":k===1?"amanhã":DIAS_LONGO[d].toLowerCase();}
+  }
+  if(alvo){ $("#av-texto").textContent=`${modNome(alvo[2])} · ${quando}, ${alvo[1]}`; }
+})();
+
+/* planos */
+let periodo="mensal";
+const brl=n=>n.toLocaleString("pt-BR",{minimumFractionDigits:0,maximumFractionDigits:0});
+function renderPlanos(){
+  $("#planos-g").innerHTML=PLANOS.map(p=>{
+    const mes=periodo==="anual"?Math.round(p.mensal*.8):p.mensal;
+    const eco=periodo==="anual"?`Economia de R$ ${brl((p.mensal-mes)*12)} por ano`:"";
+    return `<div class="plano ${p.top?"top":""}">${p.top?'<span class="fita">Mais escolhido</span>':""}
+      <h3>${esc(p.nome)}</h3><p class="sub">${esc(p.sub)}</p>
+      <div class="preco"><small>R$</small><b>${brl(mes)}</b><span>/mês${periodo==="anual"?" no plano anual":""}</span></div>
+      <div class="economia">${eco}</div>
+      <ul>${p.itens.map(i=>`<li>${esc(i)}</li>`).join("")}</ul>
+      <a class="btn" href="${wa(`Olá! Tenho interesse no plano ${p.nome} (${periodo}).`)}" target="_blank" rel="noopener">Quero o ${esc(p.nome)}</a></div>`}).join("");
+}
+$("#toggle").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;periodo=b.dataset.p;$("#toggle").querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",String(x===b)));renderPlanos();});
+
+/* aula experimental */
+$("#f-mod").innerHTML=MODALIDADES.map(m=>`<option>${esc(m.nome)}</option>`).join("");
+$("#f-dia").innerHTML=[1,2,3,4,5,6].map(d=>`<option>${DIAS_LONGO[d]}</option>`).join("");
+const tel=$("#f-tel");
+tel.addEventListener("input",()=>{let d=tel.value.replace(/\D/g,"").slice(0,11);tel.value=d.length>6?`(${d.slice(0,2)}) ${d.slice(2,d.length-4)}-${d.slice(-4)}`:d.length>2?`(${d.slice(0,2)}) ${d.slice(2)}`:d;});
+$("#form").addEventListener("submit",e=>{
+  e.preventDefault();
+  const nome=$("#f-nome").value.trim(), fone=tel.value.replace(/\D/g,"");
+  $("#e-nome").textContent=nome.length<2?"Informe seu nome.":"";
+  $("#e-tel").textContent=fone.length<10?"Informe um WhatsApp com DDD.":"";
+  if(nome.length<2||fone.length<10) return;
+  const link=wa(`Olá! Sou ${nome} e quero agendar minha aula experimental.\nModalidade: ${$("#f-mod").value}\nDia: ${$("#f-dia").value}\nWhatsApp: ${tel.value}`);
+  const ok=$("#ok"); ok.style.display="block"; ok.innerHTML=`Fechado, ${esc(nome)}! <a href="${link}" target="_blank" rel="noopener">Toque aqui se o WhatsApp não abrir</a>.`;
+  abrirLink(link);
+});
+
+/* FAQ e rodapé */
+$("#faq").innerHTML=FAQ.map((f,i)=>`<details ${i===0?"open":""}><summary>${esc(f[0])}</summary><p>${esc(f[1])}</p></details>`).join("");
+$("#horarios").innerHTML=ACADEMIA.horarios.map(h=>`<li>${esc(h)}</li>`).join("");
+$("#i-end").textContent=ACADEMIA.endereco; $("#i-ig").textContent=ACADEMIA.instagram;
+$("#wa").href=wa("Olá! Vim pelo site da Forja e quero saber mais.");
+$("#ano").textContent=agora.getFullYear();
+
+/* animações */
+const topo=$("#topo");
+addEventListener("scroll",()=>topo.classList.toggle("solid",scrollY>30),{passive:true});
+const reduz=matchMedia("(prefers-reduced-motion: reduce)").matches;
+const valores={aulas:GRADE.length,mods:MODALIDADES.length};
+function conta(el){const alvo=valores[el.dataset.conta]||0;if(reduz){el.textContent=alvo;return;}const t0=performance.now();const f=t=>{const k=Math.min(1,(t-t0)/1300);el.textContent=Math.round(alvo*(1-Math.pow(1-k,3)));if(k<1)requestAnimationFrame(f)};requestAnimationFrame(f);}
+const obs=new IntersectionObserver(es=>es.forEach(en=>{if(!en.isIntersecting)return;en.target.classList.add("on");en.target.querySelectorAll("[data-conta]").forEach(conta);obs.unobserve(en.target);}),{threshold:.15});
+document.querySelectorAll(".reveal,.hero").forEach(el=>obs.observe(el));
+
+renderDias(); renderFiltro(); renderAulas(); renderPlanos();
+}
+</script>
+</body>
+</html>
